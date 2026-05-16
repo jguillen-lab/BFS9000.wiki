@@ -17,32 +17,32 @@ The table includes both the technical component name and a more beginner-friendl
 
 | Technical part | Common name | Required quantity | Link | Optional | Note |
 |---|---:|---:|---|---|---|
-| Cherry MX / MX-compatible switch | Mechanical keyboard switch | 114 | https://s.click.aliexpress.com/e/_EuGC74A | No | [See note](#switches) |
-| Keycaps | Key covers / keycaps | 114 | https://s.click.aliexpress.com/e/_c2uyiCh9 | No | [See note](#keycaps) |
-| SK6803 MINI-E | Individual RGB LEDs | 124 | https://a.aliexpress.com/_EGzdwAQ | No | Check orientation before soldering. |
-| SSD1306 0.96" | Small OLED displays | 2 | https://a.aliexpress.com/_EvXwM1U | No | [See note](#ssd1306-oled-displays) |
-| EC11 20mm Half Shaft | Rotary encoders / knobs | 2 | https://s.click.aliexpress.com/e/_EHQvwFC | No | — |
-| 1N4148 DO-35 / IN4148 | Keyboard diodes with legs | 116 | https://s.click.aliexpress.com/e/_EyNjVEK | No | [See note](#diodes) |
-| 2.54mm PH8.5 20p | Tall pin headers | 2 | https://s.click.aliexpress.com/e/_c4CKzGYj | No | — |
-| 2.54mm PH5 20p | Low pin headers | 4 | https://s.click.aliexpress.com/e/_ExPZLYA | No | — |
-| RP2040 USB-C 16MB | Pico-style RP2040 clone board | 2 | https://a.aliexpress.com/_Eu44WHU | No | [See note](#rp2040-usb-c-16mb-boards) |
-| DIP PJ320A | TRRS jack connector | 2 | https://s.click.aliexpress.com/e/_EIj9h1Y | No | Connector used to link both halves. |
-| SI2301CDS-T1-GE3 | SMD MOSFET / transistor | 2 | https://s.click.aliexpress.com/e/_EvrHduW | No | Check package. |
-| POGO 4P | 4-pin pogo connector | 1 | https://s.click.aliexpress.com/e/_EJsFP7c | Yes | Only required for the touchpad. |
-| D2LS-11 | Small microswitch | 2 | https://s.click.aliexpress.com/e/_EGLvxrk | Yes | Only required for the touchpad. |
-| MCP23017 | I2C I/O expander | 1 | https://s.click.aliexpress.com/e/_EuA0Hny | Yes | Only required for the touchpad. |
-| TPS65 | Capacitive Trackpad | 1 | https://keycapsss.com/Azoteq-ProxSense-I2C-Touch-Sensor-Module-Capacitive-Trackpad/KC10195-65 | Yes | Only required for the touchpad. |
-| CC0805KRX7R9BB104 | 100 nF 0805 capacitor | 2 | https://s.click.aliexpress.com/e/_EymtfyI | Yes | Only required for USB protection. |
-| SI2301CDS-T1-GE3 | SMD MOSFET / transistor | 2 | https://s.click.aliexpress.com/e/_c2zS2ZHp | Yes | Only required for USB protection. |
-| 2U stabilizer | Stabilizers for long keys | 4 | https://s.click.aliexpress.com/e/_EI3xtCe | No | For 2U keys. |
-| 4Pole TRRS 3.5 M-M, 0.2m | Short male-to-male TRRS cable | 1 | https://s.click.aliexpress.com/e/_c2JvglWb | No | Cable used to connect both halves. |
-| Breakable 40-pin 2.54mm pin header | Snap-off pin header strip | 80 | https://s.click.aliexpress.com/e/_c2zpB4Hz | No | Cut to the required length. |
-| DUROCK MX Hotswap PCB | MX hot-swap sockets | 114 | https://s.click.aliexpress.com/e/_c4cyYCXZ | No | Allow switches to be replaced without desoldering. |
-| M2 10mm spacer | M2 standoff / spacer | 28 | https://s.click.aliexpress.com/e/_c39UcRWL | No | Used to assemble the keyboard layers. |
-| M2 4mm threaded nut | M2 threaded insert / nut | 2 | https://s.click.aliexpress.com/e/_c2zOkHYB | No | — |
-| M2 stainless steel 304 screw, 3mm | Short M2 screws | 2 | https://s.click.aliexpress.com/e/_c4WWo0jp | No | 3 mm screws. |
-| M2 stainless steel 304 screw, 5mm | M2 screws | 28 | https://s.click.aliexpress.com/e/_c4WWo0jp | No | 5 mm screws. |
-| 1/4W 2.2k resistor | 2.2 kΩ resistors | 6 | https://s.click.aliexpress.com/e/_c3jx2mqR | No | 1/4 W through-hole resistors. |
+| Cherry MX / MX-compatible switch | Mechanical keyboard switch | 114 | [AliExpress](https://s.click.aliexpress.com/e/_EuGC74A) | No | [See note](#switches) |
+| Keycaps | Key covers / keycaps | 114 | [AliExpress](https://s.click.aliexpress.com/e/_c2uyiCh9) | No | [See note](#keycaps) |
+| SK6803 MINI-E | Individual RGB LEDs | 124 | [AliExpress](https://a.aliexpress.com/_EGzdwAQ) | No | Check orientation before soldering. |
+| SSD1306 0.96" | Small OLED displays | 2 | [AliExpress](https://a.aliexpress.com/_EvXwM1U) | No | [See note](#ssd1306-oled-displays) |
+| EC11 20mm Half Shaft | Rotary encoders / knobs | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EHQvwFC) | No | — |
+| 1N4148 DO-35 / IN4148 | Keyboard diodes with legs | 116 | [AliExpress](https://s.click.aliexpress.com/e/_EyNjVEK) | No | [See note](#diodes) |
+| 2.54mm PH8.5 20p | Tall pin headers | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c4CKzGYj) | No | — |
+| 2.54mm PH5 20p | Low pin headers | 4 | [AliExpress](https://s.click.aliexpress.com/e/_ExPZLYA) | No | — |
+| RP2040 USB-C 16MB | Pico-style RP2040 clone board | 2 | [AliExpress](https://a.aliexpress.com/_Eu44WHU) | No | [See note](#rp2040-usb-c-16mb-boards) |
+| DIP PJ320A | TRRS jack connector | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EIj9h1Y) | No | Connector used to link both halves. |
+| SI2301CDS-T1-GE3 | SMD MOSFET / transistor | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EvrHduW) | No | Check package. |
+| POGO 4P | 4-pin pogo connector | 1 | [AliExpress](https://s.click.aliexpress.com/e/_EJsFP7c) | Yes | Only required for the touchpad. |
+| D2LS-11 | Small microswitch | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EGLvxrk) | Yes | Only required for the touchpad. |
+| MCP23017 | I2C I/O expander | 1 | [AliExpress](https://s.click.aliexpress.com/e/_EuA0Hny) | Yes | Only required for the touchpad. |
+| TPS65 | Capacitive trackpad | 1 | [Keycapsss](https://keycapsss.com/Azoteq-ProxSense-I2C-Touch-Sensor-Module-Capacitive-Trackpad/KC10195-65) | Yes | Only required for the touchpad. |
+| CC0805KRX7R9BB104 | 100 nF 0805 capacitor | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EymtfyI) | Yes | Only required for USB protection. |
+| SI2301CDS-T1-GE3 | SMD MOSFET / transistor | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c2zS2ZHp) | Yes | Only required for USB protection. |
+| 2U stabilizer | Stabilizers for long keys | 4 | [AliExpress](https://s.click.aliexpress.com/e/_EI3xtCe) | No | For 2U keys. |
+| 4Pole TRRS 3.5 M-M, 0.2m | Short male-to-male TRRS cable | 1 | [AliExpress](https://s.click.aliexpress.com/e/_c2JvglWb) | No | Cable used to connect both halves. |
+| Breakable 40-pin 2.54mm pin header | Snap-off pin header strip | 80 | [AliExpress](https://s.click.aliexpress.com/e/_c2zpB4Hz) | No | Cut to the required length. |
+| DUROCK MX Hotswap PCB | MX hot-swap sockets | 114 | [AliExpress](https://s.click.aliexpress.com/e/_c4cyYCXZ) | No | Allow switches to be replaced without desoldering. |
+| M2 10mm spacer | M2 standoff / spacer | 28 | [AliExpress](https://s.click.aliexpress.com/e/_c39UcRWL) | No | Used to assemble the keyboard layers. |
+| M2 4mm threaded nut | M2 threaded insert / nut | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c2zOkHYB) | No | — |
+| M2 stainless steel 304 screw, 3mm | Short M2 screws | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c4WWo0jp) | No | 3 mm screws. |
+| M2 stainless steel 304 screw, 5mm | M2 screws | 28 | [AliExpress](https://s.click.aliexpress.com/e/_c4WWo0jp) | No | 5 mm screws. |
+| 1/4W 2.2k resistor | 2.2 kΩ resistors | 6 | [AliExpress](https://s.click.aliexpress.com/e/_c3jx2mqR) | No | 1/4 W through-hole resistors. |
 
 ---
 

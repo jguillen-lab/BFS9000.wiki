@@ -17,32 +17,32 @@ La tabla incluye el nombre técnico de cada componente y un nombre más coloquia
 
 | Pieza técnica | Nombre común | Cantidad necesaria | Enlace | Opcional | Nota |
 |---|---:|---:|---|---|---|
-| Switch Cherry MX / compatibles MX | Interruptores mecánicos de teclado | 114 | https://s.click.aliexpress.com/e/_EuGC74A | No | [Ver nota](#switches) |
-| Keycaps | Teclas / tapas de las teclas | 114 | https://s.click.aliexpress.com/e/_c2uyiCh9 | No | [Ver nota](#keycaps) |
-| SK6803 MINI-E | LEDs RGB individuales | 124 | https://a.aliexpress.com/_EGzdwAQ | No | Revisar orientación antes de soldar. |
-| SSD1306 0,96" | Pantallas OLED pequeñas | 2 | https://a.aliexpress.com/_EvXwM1U | No | [Ver nota](#pantallas-oled-ssd1306) |
-| EC11 20mm Half Shaft | Encoders giratorios / ruedas | 2 | https://s.click.aliexpress.com/e/_EHQvwFC | No | — |
-| 1N4148 DO-35 / IN4148 | Diodos de teclado con patillas | 116 | https://s.click.aliexpress.com/e/_EyNjVEK | No | [Ver nota](#diodos) |
-| 2,54mm PH8.5 20p | Tiras de pines altas | 2 | https://s.click.aliexpress.com/e/_c4CKzGYj | No | — |
-| 2,54mm PH5 20p | Tiras de pines bajas | 4 | https://s.click.aliexpress.com/e/_ExPZLYA | No | — |
-| RP2040 USB-C 16MB | Placa controladora tipo Pico clónica | 2 | https://a.aliexpress.com/_Eu44WHU | No | [Ver nota](#placas-rp2040-usb-c-16mb) |
-| DIP PJ320A | Conector jack TRRS | 2 | https://s.click.aliexpress.com/e/_EIj9h1Y | No | Conector para unir las dos mitades. |
-| SI2301CDS-T1-GE3 | MOSFET / transistor SMD | 2 | https://s.click.aliexpress.com/e/_EvrHduW | No | Revisar encapsulado. |
-| POGO 4P | Conector pogo de 4 pines | 1 | https://s.click.aliexpress.com/e/_EJsFP7c | Sí | Solo necesario para el touchpad. |
-| D2LS-11 | Microswitch pequeño | 2 | https://s.click.aliexpress.com/e/_EGLvxrk | Sí | Solo necesario para el touchpad. |
-| MCP23017 | Expansor de E/S I2C | 1 | https://s.click.aliexpress.com/e/_EuA0Hny | Sí | Solo necesario para el touchpad. |
-| TPS65 | Capacitive Trackpad | 1 | https://keycapsss.com/Azoteq-ProxSense-I2C-Touch-Sensor-Module-Capacitive-Trackpad/KC10195-65 | Sí | Solo necesario para el touchpad. |
-| CC0805KRX7R9BB104 | Condensador 100 nF 0805 | 2 | https://s.click.aliexpress.com/e/_EymtfyI | Sí | Solo necesario para protección USB. |
-| SI2301CDS-T1-GE3 | MOSFET / transistor SMD | 2 | https://s.click.aliexpress.com/e/_c2zS2ZHp | Sí | Solo necesario para protección USB. |
-| Estabilizador 2U | Estabilizadores para teclas largas | 4 | https://s.click.aliexpress.com/e/_EI3xtCe | No | Para teclas de tamaño 2U. |
-| 4Pole TRRS 3.5 M-M, 0.2m | Cable TRRS macho-macho corto | 1 | https://s.click.aliexpress.com/e/_c2JvglWb | No | Cable para conectar las dos mitades. |
-| Cabecera de pin rompible de 40 pines 2,54mm | Tira de pines separable | 80 | https://s.click.aliexpress.com/e/_c2zpB4Hz | No | Se corta a la longitud necesaria. |
-| DUROCK MX Hotswap PCB | Sockets hot-swap para switches MX | 114 | https://s.click.aliexpress.com/e/_c4cyYCXZ | No | Permiten cambiar switches sin desoldar. |
-| Separador M2 10mm | Separadores / espaciadores M2 | 28 | https://s.click.aliexpress.com/e/_c39UcRWL | No | Para montar las capas del teclado. |
-| Tuerca roscada M2 4mm | Insertos / tuercas M2 | 2 | https://s.click.aliexpress.com/e/_c2zOkHYB | No | — |
-| Tornillo M2 acero inoxidable 304 de 3mm | Tornillos M2 cortos | 2 | https://s.click.aliexpress.com/e/_c4WWo0jp | No | Tornillos de 3 mm. |
-| Tornillo M2 acero inoxidable 304 de 5mm | Tornillos M2 | 28 | https://s.click.aliexpress.com/e/_c4WWo0jp | No | Tornillos de 5 mm. |
-| Resistencia 1/4 2.2k | Resistencias de 2,2 kΩ | 6 | https://s.click.aliexpress.com/e/_c3jx2mqR | No | Resistencias through-hole de 1/4 W. |
+| Switch Cherry MX / compatibles MX | Interruptores mecánicos de teclado | 114 | [AliExpress](https://s.click.aliexpress.com/e/_EuGC74A) | No | [Ver nota](#switches) |
+| Keycaps | Teclas / tapas de las teclas | 114 | [AliExpress](https://s.click.aliexpress.com/e/_c2uyiCh9) | No | [Ver nota](#keycaps) |
+| SK6803 MINI-E | LEDs RGB individuales | 124 | [AliExpress](https://a.aliexpress.com/_EGzdwAQ) | No | Revisar orientación antes de soldar. |
+| SSD1306 0,96" | Pantallas OLED pequeñas | 2 | [AliExpress](https://a.aliexpress.com/_EvXwM1U) | No | [Ver nota](#pantallas-oled-ssd1306) |
+| EC11 20mm Half Shaft | Encoders giratorios / ruedas | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EHQvwFC) | No | — |
+| 1N4148 DO-35 / IN4148 | Diodos de teclado con patillas | 116 | [AliExpress](https://s.click.aliexpress.com/e/_EyNjVEK) | No | [Ver nota](#diodos) |
+| 2,54mm PH8.5 20p | Tiras de pines altas | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c4CKzGYj) | No | — |
+| 2,54mm PH5 20p | Tiras de pines bajas | 4 | [AliExpress](https://s.click.aliexpress.com/e/_ExPZLYA) | No | — |
+| RP2040 USB-C 16MB | Placa controladora tipo Pico clónica | 2 | [AliExpress](https://a.aliexpress.com/_Eu44WHU) | No | [Ver nota](#placas-rp2040-usb-c-16mb) |
+| DIP PJ320A | Conector jack TRRS | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EIj9h1Y) | No | Conector para unir las dos mitades. |
+| SI2301CDS-T1-GE3 | MOSFET / transistor SMD | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EvrHduW) | No | Revisar encapsulado. |
+| POGO 4P | Conector pogo de 4 pines | 1 | [AliExpress](https://s.click.aliexpress.com/e/_EJsFP7c) | Sí | Solo necesario para el touchpad. |
+| D2LS-11 | Microswitch pequeño | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EGLvxrk) | Sí | Solo necesario para el touchpad. |
+| MCP23017 | Expansor de E/S I2C | 1 | [AliExpress](https://s.click.aliexpress.com/e/_EuA0Hny) | Sí | Solo necesario para el touchpad. |
+| TPS65 | Trackpad capacitivo | 1 | [Keycapsss](https://keycapsss.com/Azoteq-ProxSense-I2C-Touch-Sensor-Module-Capacitive-Trackpad/KC10195-65) | Sí | Solo necesario para el touchpad. |
+| CC0805KRX7R9BB104 | Condensador 100 nF 0805 | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EymtfyI) | Sí | Solo necesario para protección USB. |
+| SI2301CDS-T1-GE3 | MOSFET / transistor SMD | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c2zS2ZHp) | Sí | Solo necesario para protección USB. |
+| Estabilizador 2U | Estabilizadores para teclas largas | 4 | [AliExpress](https://s.click.aliexpress.com/e/_EI3xtCe) | No | Para teclas de tamaño 2U. |
+| 4Pole TRRS 3.5 M-M, 0.2m | Cable TRRS macho-macho corto | 1 | [AliExpress](https://s.click.aliexpress.com/e/_c2JvglWb) | No | Cable para conectar las dos mitades. |
+| Cabecera de pin rompible de 40 pines 2,54mm | Tira de pines separable | 80 | [AliExpress](https://s.click.aliexpress.com/e/_c2zpB4Hz) | No | Se corta a la longitud necesaria. |
+| DUROCK MX Hotswap PCB | Sockets hot-swap para switches MX | 114 | [AliExpress](https://s.click.aliexpress.com/e/_c4cyYCXZ) | No | Permiten cambiar switches sin desoldar. |
+| Separador M2 10mm | Separadores / espaciadores M2 | 28 | [AliExpress](https://s.click.aliexpress.com/e/_c39UcRWL) | No | Para montar las capas del teclado. |
+| Tuerca roscada M2 4mm | Insertos / tuercas M2 | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c2zOkHYB) | No | — |
+| Tornillo M2 acero inoxidable 304 de 3mm | Tornillos M2 cortos | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c4WWo0jp) | No | Tornillos de 3 mm. |
+| Tornillo M2 acero inoxidable 304 de 5mm | Tornillos M2 | 28 | [AliExpress](https://s.click.aliexpress.com/e/_c4WWo0jp) | No | Tornillos de 5 mm. |
+| Resistencia 1/4 2.2k | Resistencias de 2,2 kΩ | 6 | [AliExpress](https://s.click.aliexpress.com/e/_c3jx2mqR) | No | Resistencias through-hole de 1/4 W. |
 
 ---
 
