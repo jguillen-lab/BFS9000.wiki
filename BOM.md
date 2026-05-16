@@ -20,6 +20,7 @@ The table includes both the technical component name and a more beginner-friendl
 | Cherry MX / MX-compatible switch | Mechanical keyboard switch | 114 | [AliExpress](https://s.click.aliexpress.com/e/_EuGC74A) | No | [See note](#switches) |
 | Keycaps | Key covers / keycaps | 114 | [AliExpress](https://s.click.aliexpress.com/e/_c2uyiCh9) | No | [See note](#keycaps) |
 | SK6803 MINI-E | Individual RGB LEDs | 124 | [AliExpress](https://a.aliexpress.com/_EGzdwAQ) | No | Check orientation before soldering. |
+| PMEG3050EP,115 | Schottky Diode | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c4kxRLtD) | No | Check orientation before soldering. |
 | SSD1306 0.96" | Small OLED displays | 2 | [AliExpress](https://a.aliexpress.com/_EvXwM1U) | No | [See note](#ssd1306-oled-displays) |
 | EC11 20mm Half Shaft | Rotary encoders / knobs | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EHQvwFC) | No | — |
 | 1N4148 DO-35 / IN4148 | Keyboard diodes with legs | 116 | [AliExpress](https://s.click.aliexpress.com/e/_EyNjVEK) | No | [See note](#diodes) |
