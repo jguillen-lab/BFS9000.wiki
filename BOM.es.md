@@ -29,7 +29,6 @@ La tabla incluye el nombre técnico de cada componente y un nombre más coloquia
 | 2,54mm PH5 20p | Tiras de pines bajas | 4 | [AliExpress](https://s.click.aliexpress.com/e/_ExPZLYA) | No | — |
 | RP2040 USB-C 16MB | Placa controladora tipo Pico clónica | 2 | [AliExpress](https://a.aliexpress.com/_Eu44WHU) | No | [Ver nota](#placas-rp2040-usb-c-16mb) |
 | DIP PJ320A | Conector jack TRRS | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EIj9h1Y) | No | Conector para unir las dos mitades. |
-| SI2301CDS-T1-GE3 | MOSFET / transistor SMD | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EvrHduW) | No | Revisar encapsulado. |
 | POGO 4P | Conector pogo de 4 pines | 1 | [AliExpress](https://s.click.aliexpress.com/e/_EJsFP7c) | Sí | Solo necesario para el touchpad. |
 | D2LS-11 | Microswitch pequeño | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EGLvxrk) | Sí | Solo necesario para el touchpad. |
 | MCP23017 | Expansor de E/S I2C | 1 | [AliExpress](https://s.click.aliexpress.com/e/_EuA0Hny) | Sí | Solo necesario para el touchpad. |
