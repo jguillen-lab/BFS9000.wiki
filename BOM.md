@@ -29,7 +29,6 @@ The table includes both the technical component name and a more beginner-friendl
 | 2.54mm PH5 20p | Low pin headers | 4 | [AliExpress](https://s.click.aliexpress.com/e/_ExPZLYA) | No | — |
 | RP2040 USB-C 16MB | Pico-style RP2040 clone board | 2 | [AliExpress](https://a.aliexpress.com/_Eu44WHU) | No | [See note](#rp2040-usb-c-16mb-boards) |
 | DIP PJ320A | TRRS jack connector | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EIj9h1Y) | No | Connector used to link both halves. |
-| SI2301CDS-T1-GE3 | SMD MOSFET / transistor | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EvrHduW) | No | Check package. |
 | POGO 4P | 4-pin pogo connector | 1 | [AliExpress](https://s.click.aliexpress.com/e/_EJsFP7c) | Yes | Only required for the touchpad. |
 | D2LS-11 | Small microswitch | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EGLvxrk) | Yes | Only required for the touchpad. |
 | MCP23017 | I2C I/O expander | 1 | [AliExpress](https://s.click.aliexpress.com/e/_EuA0Hny) | Yes | Only required for the touchpad. |
