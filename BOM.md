@@ -25,7 +25,7 @@ The table includes both the technical component name and a more beginner-friendl
 | SSD1306 0.96" | Small OLED displays | 2 | [AliExpress](https://a.aliexpress.com/_EvXwM1U) | No | [See note](#ssd1306-oled-displays) |
 | EC11 20mm Half Shaft | Rotary encoders / knobs | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EHQvwFC) | No | — |
 | 1N4148 DO-35 / IN4148 | Keyboard diodes with legs | 116 | [AliExpress](https://s.click.aliexpress.com/e/_EyNjVEK) | No | [See note](#diodes) |
-| 2.54mm PH8.5 20p | Tall pin headers | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c4CKzGYj) | No | — |
+| 2.54mm PH8.5 4p | Tall pin headers | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c4CKzGYj) | No | — |
 | 2.54mm PH5 20p | Low pin headers | 4 | [AliExpress](https://s.click.aliexpress.com/e/_ExPZLYA) | No | — |
 | RP2040 USB-C 16MB | Pico-style RP2040 clone board | 2 | [AliExpress](https://a.aliexpress.com/_Eu44WHU) | No | [See note](#rp2040-usb-c-16mb-boards) |
 | DIP PJ320A | TRRS jack connector | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EIj9h1Y) | No | Connector used to link both halves. |
