@@ -36,6 +36,8 @@
 
 ## Before you start
 
+![Fully assembled PCB](https://github.com/jguillen-lab/BFS9000/wiki/images/fully-assembled-pcb.jpg)
+
 The BFS9000 is a custom keyboard based on QMK/Vial firmware, custom hardware and addressable RGB LEDs.
 
 This guide covers the general assembly process. Some features are optional and may require additional components, such as OLED displays, a touchpad or USB protection.
@@ -58,7 +60,6 @@ Before you start:
 
 * Read this guide completely at least once.
 * Review the bill of materials.
-* Check your PCB revision.
 * Decide which PCB will be built as the main half and which one as the secondary half.
 * Check the orientation of every component before soldering.
 * Do not connect the keyboard over USB until you have visually inspected the solder joints.
@@ -72,7 +73,7 @@ Before you start:
 
 The bill of materials is kept on a separate page:
 
-* [BOM](BOM)
+* [BOM](https://github.com/jguillen-lab/BFS9000/wiki/BOM)
 
 It is not duplicated here to avoid maintaining the same information in two different places.
 
@@ -93,11 +94,11 @@ Before starting the build, pay special attention to:
 
 Basic tools:
 
-* Fine-tip soldering iron.
-* Solder.
+* Fine-tip soldering iron. I recommend the [[TS100 / TS101](https://s.click.aliexpress.com/e/_c3SMV7bb)](https://s.click.aliexpress.com/e/_c3SMV7bb) if you do not already have one.
+* Solder. I use AVALVA Sn60/Pb40 with flux core.
 * Flux.
-* Tweezers.
-* Flush cutters.
+* Tweezers. These are [[cheap and anti-static](https://s.click.aliexpress.com/e/_c3Mx0gjr)](https://s.click.aliexpress.com/e/_c3Mx0gjr), but not especially high quality.
+* Flush cutters. These [[cut well and are cheap](https://s.click.aliexpress.com/e/_c3xakqhF)](https://s.click.aliexpress.com/e/_c3xakqhF), but the cut-off lead can fly away quite violently.
 * Screwdriver suitable for the screws used in the build.
 * Multimeter.
 * Kapton tape or electrical tape, if you need to protect nearby areas.
@@ -107,7 +108,6 @@ Recommended, but not mandatory:
 
 * Magnifying glass or microscope.
 * Soldering base or PCB holder.
-* Continuity tester.
 * Switch puller.
 * Protected USB power source or a cheap USB hub for the first power-on test.
 
@@ -123,13 +123,15 @@ Once they are placed correctly, it is highly recommended to mark each PCB with a
 * `TOP` / `BOTTOM`, to avoid confusing the top and bottom side.
 * `MAIN` / `SECONDARY`, if you want to distinguish the main half from the secondary half.
 
+![Labelled PCB](https://github.com/jguillen-lab/BFS9000/wiki/images/face-label.jpg)
+
 This helps prevent mistakes when flipping the PCB during assembly.
 
 ### Top side
 
 In the reference configuration used by this guide, the following parts are placed on the top side:
 
-* controller headers;
+* controller and display headers;
 * TRRS connectors;
 * encoders;
 * underglow LEDs.
@@ -143,7 +145,7 @@ Note that not all of these components are soldered from the same side:
 
 In the reference configuration used by this guide, most of the remaining components are placed and soldered on the bottom side.
 
-The exception is through-hole components, which may be inserted from one side and soldered from the other depending on the chosen configuration. This guide assumes the same configuration used by the author, where the per-key diodes and resistors are soldered from the top side.
+The exception is through-hole components, which may be inserted from one side and soldered from the other depending on the chosen configuration. This guide assumes the same configuration used by me, where the per-key diodes and resistors are soldered from the top side.
 
 Before soldering, always distinguish between:
 
@@ -155,16 +157,13 @@ Before continuing, clearly identify:
 
 * which PCB will be the left half;
 * which PCB will be the right half;
-* which PCB will be the main half;
-* which PCB will be the secondary half;
 * top side;
 * bottom side;
 * controller orientation;
 * TRRS connector position;
 * encoder position;
 * underglow LED position;
-* per-key LED position;
-* hardware revision.
+* per-key LED position.
 
 > Do not continue until the orientation of both PCBs is clear. Many build errors come from soldering a component on the correct side, but on the wrong PCB or with the PCB rotated.
 
@@ -176,9 +175,9 @@ The recommended approach is not to assemble all components on both halves at onc
 
 Recommended strategy:
 
-1. Build the main half.
+1. Build the main controller side.
 2. Test power and USB detection.
-3. Flash the firmware if needed.
+3. Flash the firmware.
 4. Test the full matrix for that half.
 5. Test the RGB LEDs for that half.
 6. Fix any issue before continuing.
@@ -193,7 +192,7 @@ Within each half, the recommended assembly order is to go from the lowest compon
 Initial order for each half:
 
 1. Initial PCB inspection.
-2. Identification of top side, bottom side and half role.
+2. Identification of top side and bottom side.
 3. Half identification resistor, if applicable.
 4. Diodes.
 5. Resistors and small components.
@@ -232,31 +231,35 @@ Do not power the PCB yet if you see any obvious damage.
 
 ## 2. Half identification resistor
 
-The firmware identifies the keyboard half by reading the identification resistor soldered on the PCB.
+The firmware identifies which half of the keyboard each PCB is by reading the soldered identification resistor.
 
 Before soldering it:
 
-* Decide whether this PCB will be the main half or the secondary half.
-* Check the value required for that role.
-* Check the correct position on the PCB.
-* Make sure you are soldering it on the correct PCB and the correct side.
+* Decide whether this PCB will be used as the right half or the left half.
+* Make sure both PCBs are placed in their natural keyboard position.
+* Check the correct footprint before soldering.
+* Use `RIGHT_HAND1` for the right half.
+* Use `LEFT_HAND1` for the left half.
 
-Process:
+The resistor itself has no polarity, so its physical orientation does not matter. What matters is soldering it in the correct position for the side you want that PCB to become.
 
-1. Place both PCBs in their natural keyboard position.
-2. Mark which one will be the main half and which one will be the secondary half.
-3. Locate the identification resistor footprint.
-4. Solder the correct resistor for that half.
-5. Visually inspect the solder joints.
-6. Do not continue until the role of the PCB is clear.
-
-> This step is important because the same PCB can be used for both halves. A wrong identification resistor can make the firmware detect the half incorrectly.
+> If you want to use a different side-detection method, you will need to modify the firmware.
 
 ---
 
 ## 3. Diodes
 
 Diodes are directional components. Installing them backwards may cause a key, row or column not to work correctly.
+
+The diodes are marked with vertical lines. These lines must match the line shown on the PCB silkscreen. There is one diode per key, plus one diode per encoder.
+
+If you use 1N4148 DO-35 diodes, solder them in the position marked `B`. If you use SMD diodes, solder them in the position marked `A`.
+
+![Diode silkscreen](https://github.com/jguillen-lab/BFS9000/wiki/images/diode-silk.jpg)
+
+You also need to solder the Schottky diode `D31`, located near the RP2040 area. I normally solder it on the same side as the matrix diodes, but you can also place it on the top side. It does not matter electrically.
+
+![Schottky diode D31](https://github.com/jguillen-lab/BFS9000/wiki/images/diode-D31.jpg)
 
 Before soldering:
 
@@ -273,6 +276,8 @@ Recommended process:
 5. Solder the other leg.
 6. Cut the excess legs, if applicable.
 
+::TODO:: Add video or GIF of the process.
+
 After soldering, check:
 
 * that there are no solder bridges;
@@ -282,6 +287,32 @@ After soldering, check:
 ---
 
 ## 4. Resistors and small components
+
+You need to solder three resistors per PCB:
+
+* one resistor for the `SDA` line;
+* one resistor for the `SCL` line;
+* one resistor so the firmware can automatically detect whether that PCB is the right half or the left half of the keyboard.
+
+The pull-up resistors on the `SDA` and `SCL` lines are required. Their function is to keep both lines in a stable HIGH state, or logical `1`, because devices on an $I^2C$ bus do not actively drive the line high: they can only pull it LOW, or logical `0` / ground.
+
+The side-detection resistor is not strictly required from an electrical point of view, but the current firmware expects it in order to identify each half automatically. If you want to use another detection method, you will need to modify the firmware.
+
+All resistors used in this part are **1/4 W, 2.2 kΩ resistors**. They have no polarity, so they can be soldered in either orientation.
+
+In my build, I usually place them as shown in the Wiki header image, but their physical orientation does not affect how they work.
+
+You will also need to solder a capacitor in `C1` and/or `C2`, depending on the side of the board. Use `C1` for the right half and `C2` for the left half.
+
+Position summary:
+
+* `R3`: pull-up resistor for one $I^2C$ line.
+* `R4`: pull-up resistor for the other $I^2C$ line.
+* `RIGHT_HAND1`: identification resistor for the right half.
+* `LEFT_HAND1`: identification resistor for the left half.
+* `C1` / `C2`: capacitors depending on the side where the PCB will be used.
+
+Before soldering the identification resistor, make sure you have decided which PCB will be the right half and which one will be the left half.
 
 Before soldering:
 
@@ -296,18 +327,76 @@ Recommended process:
 3. Solder using a small amount of solder.
 4. Inspect with magnification or good lighting.
 
+::TODO:: Add video or GIF of the process.
+
 ---
 
 ## 5. RGB LEDs
 
-The addressable RGB LEDs are one of the most delicate parts of the build.
+The addressable RGB LEDs are one of the most delicate parts of the build. On the BFS9000, you need to solder LEDs on each side of the keyboard, but not all of them are placed on the same side of the PCB.
+
+There are two main types of LEDs:
+
+* **Per-key LEDs**: soldered on the same side as the hot-swap sockets, which is the bottom side of the PCB.
+* **Underglow LEDs**: soldered on the top side of the PCB, the same side where the controller, connectors and keys are placed.
+
+All LED positions are numbered on the PCB. This numbering is not only a visual reference: it also indicates the order of the LED data chain.
+
+The LED chain follows this order:
+
+1. `MLED1` to `MLED29`
+   LEDs for the `MAIN` part of the keyboard. This is the main area, where most keys are located. These are per-key LEDs.
+
+2. `MULED1` to `MULED3`
+   `MAIN UNDERGLOW` LEDs. These are the underglow LEDs for the main section.
+
+3. `TLED1` to `TLED6`
+   LEDs for the `TOP` part, corresponding to the function keys. These are per-key LEDs.
+
+4. `SLED1` to `SLED22`
+   LEDs for the `SIDE` part. These are per-key LEDs for the side section.
+
+5. `SULED1` to `SULED2`
+   `SIDE UNDERGLOW` LEDs. These are the underglow LEDs for the side section.
+
+Therefore, the recommended soldering order is:
+
+1. `MLED`
+2. `MULED`
+3. `TLED`
+4. `SLED`
+5. `SULED`
+
+This order matches the data-chain path. This is important when diagnosing faults.
+
+For example, if you solder from `MLED1` to `MLED5` and only the LEDs up to `MLED3` turn on, the problem will usually be around `MLED3` or `MLED4`:
+
+* `MLED3` may turn on but fail to send data correctly to the next LED.
+* `MLED4` may not be receiving data, power or ground correctly.
+* One or more pins may also be poorly soldered on either of those two LEDs.
+
+When an LED chain breaks, the fault is usually at the last LED that works or the first LED that does not turn on. This is why it is a good idea to test in sections instead of soldering every LED before the first check.
+
+If you are splitting the keyboard and removing the `TOP` section, keep in mind that the `SIDE` LEDs will no longer receive chain continuity through that area. To make the `SIDE` LEDs work without the `TOP` section, you must bridge `J5` and `J6`.
+
+![J5 J6 bridge](https://github.com/jguillen-lab/BFS9000/wiki/images/J5-J6-bridge.jpg)
+
+Before powering the PCB, carefully check:
+
+* orientation of each LED;
+* solder bridges between pads;
+* unsoldered pins;
+* power continuity;
+* data continuity between the last working LED and the first LED that does not turn on.
 
 Before soldering:
 
 * Check the exact LED model.
-* Check the orientation.
+* Check the orientation of each LED before soldering it. The silkscreen dot next to the pad must match the LED pin with the diagonal cut. Also, these LEDs are soldered with the illuminated side facing down towards the PCB; while soldering them, you will not see the light-emitting side.
 * Identify data input and data output.
 * Review the order of the LED chain.
+
+![LED position](https://github.com/jguillen-lab/BFS9000/wiki/images/led-position.jpg)
 
 Recommended process:
 
@@ -318,6 +407,8 @@ Recommended process:
 5. If possible, test the chain before installing all LEDs.
 
 A wrongly oriented or damaged LED may break the chain from that point onwards.
+
+::TODO:: Add video or GIF of the process.
 
 ---
 
@@ -793,7 +884,7 @@ Checks:
 
 ## Related pages
 
-* [BOM](BOM)
+* [BOM](https://github.com/jguillen-lab/BFS9000/wiki/BOM)
 * PCB-Notes
 * Case-and-mechanical-parts
 * OLED-displays
