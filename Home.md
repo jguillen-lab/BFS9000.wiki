@@ -29,7 +29,7 @@ The goal of this wiki is to document the project in a practical way: what parts 
 ### Hardware
 
 - [BOM / Lista de materiales](BOM.es)
-- Assembly guide — coming soon
+- [Buildguide](Build-Guide)
 - PCB notes — coming soon
 - Case and mechanical parts — coming soon
 - OLED displays — coming soon
