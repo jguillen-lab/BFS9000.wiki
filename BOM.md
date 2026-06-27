@@ -20,15 +20,15 @@ The table includes both the technical component name and a more beginner-friendl
 | Cherry MX / MX-compatible switch | Mechanical keyboard switch | 114 | [AliExpress](https://s.click.aliexpress.com/e/_EuGC74A) | No | [See note](#switches) |
 | Keycaps | Key covers / keycaps | 114 | [AliExpress](https://s.click.aliexpress.com/e/_c2uyiCh9) | No | [See note](#keycaps) |
 | SK6803 MINI-E | Individual RGB LEDs | 124 | [AliExpress](https://a.aliexpress.com/_EGzdwAQ) | No | Check orientation before soldering. |
+| CL21B105KBFNNNE | 1 uF 0805 capacitor | 2 | [AliExpress](https://a.aliexpress.com/_Eu89EkA) | No | — |
 | PMEG3050EP,115 | Schottky Diode | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c4kxRLtD) | No | Check orientation before soldering. |
 | SSD1306 0.96" | Small OLED displays | 2 | [AliExpress](https://a.aliexpress.com/_EvXwM1U) | No | [See note](#ssd1306-oled-displays) |
 | EC11 20mm Half Shaft | Rotary encoders / knobs | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EHQvwFC) | No | — |
 | 1N4148 DO-35 / IN4148 | Keyboard diodes with legs | 116 | [AliExpress](https://s.click.aliexpress.com/e/_EyNjVEK) | No | [See note](#diodes) |
-| 2.54mm PH8.5 20p | Tall pin headers | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c4CKzGYj) | No | — |
+| 2.54mm PH8.5 4p | Tall pin headers | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c4CKzGYj) | No | — |
 | 2.54mm PH5 20p | Low pin headers | 4 | [AliExpress](https://s.click.aliexpress.com/e/_ExPZLYA) | No | — |
 | RP2040 USB-C 16MB | Pico-style RP2040 clone board | 2 | [AliExpress](https://a.aliexpress.com/_Eu44WHU) | No | [See note](#rp2040-usb-c-16mb-boards) |
 | DIP PJ320A | TRRS jack connector | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EIj9h1Y) | No | Connector used to link both halves. |
-| SI2301CDS-T1-GE3 | SMD MOSFET / transistor | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EvrHduW) | No | Check package. |
 | POGO 4P | 4-pin pogo connector | 1 | [AliExpress](https://s.click.aliexpress.com/e/_EJsFP7c) | Yes | Only required for the touchpad. |
 | D2LS-11 | Small microswitch | 2 | [AliExpress](https://s.click.aliexpress.com/e/_EGLvxrk) | Yes | Only required for the touchpad. |
 | MCP23017 | I2C I/O expander | 1 | [AliExpress](https://s.click.aliexpress.com/e/_EuA0Hny) | Yes | Only required for the touchpad. |
