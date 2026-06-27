@@ -91,7 +91,7 @@ Antes de empezar:
 
 La lista de materiales está en una página separada:
 
--   [BOM.es](https://chatgpt.com/g/g-p-699c4640c8c4819195e790294cbd6166-qmk/c/BOM.es)
+-   [BOM.es](https://github.com/jguillen-lab/BFS9000/wiki/BOM.es)
     
 
 No se duplica aquí para evitar que la información se desactualice en dos sitios distintos.
@@ -1111,7 +1111,7 @@ Comprobaciones:
 
 ## Páginas relacionadas
 
--   [BOM.es](https://chatgpt.com/g/g-p-699c4640c8c4819195e790294cbd6166-qmk/c/BOM.es)
+-   [BOM.es](https://github.com/jguillen-lab/BFS9000/wiki/BOM.es)
     
 -   PCB-Notes.es
     
