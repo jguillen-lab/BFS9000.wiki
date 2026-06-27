@@ -40,7 +40,9 @@
 
 ## Antes de empezar
 
-La BFS9000 es un teclado personalizado basado en firmware QMK/Vial, hardware propio y LEDs RGB direccionables.
+![Placa completamente soldada](https://github.com/jguillen-lab/BFS9000/wiki/images/fully-assembled-pcb.jpg)
+
+El BFS9000 es un teclado personalizado basado en firmware QMK/Vial, hardware propio y LEDs RGB direccionables.
 
 Esta guía cubre el montaje general del teclado. Algunas funciones son opcionales y pueden requerir componentes adicionales, como OLED, touchpad o protección USB.
 
@@ -70,9 +72,7 @@ Antes de empezar:
 -   Lee esta guía completa al menos una vez.
     
 -   Revisa la lista de materiales.
-    
--   Comprueba la revisión de tu PCB.
-    
+        
 -   Decide qué PCB vas a montar como parte principal y cuál como parte secundaria.
     
 -   Verifica la orientación de cada componente antes de soldar.
@@ -121,15 +121,15 @@ Antes de empezar el montaje, revisa especialmente:
 
 Herramientas básicas:
 
--   Soldador de punta fina.
+-   Soldador de punta fina. Recomiendo el [TS100 / TS101](https://s.click.aliexpress.com/e/_c3SMV7bb) si no tienes ya uno
     
--   Estaño.
+-   Estaño. Uso AVALVA Sn60/Pb40 con flux en el núcleo.
     
 -   Flux.
     
--   Pinzas.
+-   Pinzas. [Baratas y antiestáticas](https://s.click.aliexpress.com/e/_c3Mx0gjr), pero no de muy buena calidad.
     
--   Alicates de corte.
+-   Alicates de corte. Estos [cortan bien y son baratos](https://s.click.aliexpress.com/e/_c3xakqhF), pero despiden el corte de forma violenta.
     
 -   Destornillador adecuado para la tornillería.
     
@@ -145,9 +145,7 @@ Recomendado, pero no obligatorio:
 -   Lupas o microscopio.
     
 -   Base de soldadura o soporte para PCB.
-    
--   Tester de continuidad.
-    
+        
 -   Extractor de switches.
     
 -   Fuente USB con protección o hub USB barato para la primera prueba.
@@ -167,7 +165,8 @@ Una vez colocadas, es muy recomendable marcar cada una con un trozo pequeño de 
 -   `TOP` / `BOTTOM`, para no confundir la cara superior e inferior.
     
 -   `MAIN` / `SECONDARY`, si quieres diferenciar la parte principal de la secundaria.
-    
+
+![Placa etiquetada ](https://github.com/jguillen-lab/BFS9000/wiki/images/face-label.jpg)    
 
 Esto evita errores al girar la PCB durante el montaje.
 
@@ -175,7 +174,7 @@ Esto evita errores al girar la PCB durante el montaje.
 
 En la configuración de referencia de esta guía, en la cara superior van colocados:
 
--   headers de los controladores;
+-   headers de los controladores y pantalla;
     
 -   conectores TRRS;
     
@@ -195,7 +194,7 @@ Ten en cuenta que no todos estos componentes se sueldan desde la misma cara:
 
 En la configuración de referencia de esta guía, en la cara inferior van colocados y soldados la mayoría de componentes restantes.
 
-La excepción son los componentes de agujero pasante que, según la configuración elegida, pueden colocarse por una cara y soldarse por la otra. En esta guía se asume la configuración usada por el autor, donde los diodos por tecla y las resistencias se sueldan por la cara superior.
+La excepción son los componentes de agujero pasante que, según la configuración elegida, pueden colocarse por una cara y soldarse por la otra. En esta guía se asume la configuración usada por mí, donde los diodos por tecla y las resistencias se sueldan por la cara superior.
 
 Antes de soldar, diferencia siempre entre:
 
@@ -212,10 +211,6 @@ Antes de continuar, identifica claramente:
     
 -   qué PCB será la mitad derecha;
     
--   qué PCB será la parte principal;
-    
--   qué PCB será la parte secundaria;
-    
 -   cara superior;
     
 -   cara inferior;
@@ -228,10 +223,7 @@ Antes de continuar, identifica claramente:
     
 -   posición de los LEDs underglow;
     
--   posición de los LEDs por tecla;
-    
--   revisión de hardware.
-    
+-   posición de los LEDs por tecla;    
 
 > No avances hasta tener clara la orientación de ambas placas. Muchos errores de montaje vienen de soldar un componente en la cara correcta, pero en la PCB equivocada o con la placa girada.
 
@@ -244,11 +236,11 @@ El orden recomendado no es montar todos los componentes de las dos mitades a la 
 
 La estrategia recomendada es:
 
-1.  Montar la parte principal.
+1.  Montar el controlador principal.
     
 2.  Probar alimentación y detección USB.
     
-3.  Flashear firmware si hace falta.
+3.  Flashear firmware.
     
 4.  Probar la matriz completa de esa parte.
     
@@ -273,7 +265,7 @@ Orden inicial por cada mitad:
 
 1.  Inspección inicial de la PCB.
     
-2.  Identificación de cara superior, cara inferior y rol de la mitad.
+2.  Identificación de cara superior y cara inferior.
     
 3.  Resistencia de identificación de parte, si aplica.
     
@@ -332,7 +324,13 @@ Antes de soldar:
 
 ## 2. Diodos
 
-Los diodos son componentes con orientación. Montarlos al revés puede hacer que una tecla, fila o columna no funcione correctamente.
+Los diodos son componentes con orientación. Montarlos al revés puede hacer que una tecla, fila o columna no funcione correctamente. Los diodos vienen marcados con unas líneas verticales. Tienes que hacerlas coincidir con la línea de la serigrafía de la placa. Hay un diodo por cada tecla más uno por encoder. Si decides utilizar los 1N4148 DO-35 tendrás que soldar en la letra "B" y si usas los SMD en la letra "A". 
+
+![Serigrafía de los diodos](https://github.com/jguillen-lab/BFS9000/wiki/images/diode-silk.jpg)
+
+Adicionalmente hay que soldar el Diodo Schottky D31 (cerca del lugar en el que va la RP2040). Yo normalmente lo sueldo en la misma cara de los diodos de la matriz, pero puedes ponerlo en la superior. Es indiferente.
+
+![Diodo Schottky D31](https://github.com/jguillen-lab/BFS9000/wiki/images/diode-D31.jpg)
 
 Antes de soldar:
 
@@ -357,6 +355,7 @@ Proceso recomendado:
     
 6.  Corta el sobrante de las patas, si corresponde.
     
+::TODO:: Añadir vídeo o GIF del proceso.
 
 Después de soldar, revisa:
 
@@ -370,6 +369,32 @@ Después de soldar, revisa:
 ----------
 
 ## 3. Resistencias y componentes pequeños
+
+Vas a tener que soldar tres resistencias por PCB:
+
+* una resistencia para la línea SDA;
+* una resistencia para la línea SCL;
+* una resistencia para que el firmware pueda detectar automáticamente si esa PCB corresponde a la parte derecha o a la parte izquierda del teclado.
+
+Las resistencias de pull-up de las líneas SDA y SCL son obligatorias. Su función es mantener ambas líneas en estado ALTO (1 lógico) de forma estable, ya que los dispositivos de un bus I2C no fuerzan la línea a nivel alto: solo pueden llevarla a BAJO (0 lógico / tierra).
+
+La resistencia de detección de lado no es estrictamente obligatoria a nivel eléctrico, pero el firmware actual cuenta con ella para identificar automáticamente cada parte del teclado. Si quieres usar otro método de detección, tendrás que modificar el firmware.
+
+Todas las resistencias usadas en esta parte son resistencias de 1/4 W y 2.2 kΩ. No tienen polaridad, así que pueden soldarse en cualquiera de las dos orientaciones.
+
+En mi montaje suelo colocarlas como aparecen en la imagen de cabecera de la Wiki, pero la orientación física no afecta a su funcionamiento.
+
+Además, tendrás que soldar un condensador en C1 y/o C2, según la cara de la placa. En C1 para la parte derecha y en C2 para la parte izquierda.
+
+Resumen de posiciones:
+
+R3: pull-up de una línea I2C.
+R4: pull-up de la otra línea I2C.
+RIGHT_HAND1: resistencia de identificación para la parte derecha.
+LEFT_HAND1: resistencia de identificación para la parte izquierda.
+C1 / C2: condensadores según el lado en el que se vaya a utilizar la PCB.
+
+Antes de soldar la resistencia de identificación, asegúrate de que has decidido qué PCB será la parte derecha y cuál será la parte izquierda.
 
 Antes de soldar:
 
@@ -390,23 +415,81 @@ Proceso recomendado:
     
 4.  Revisa con lupa o buena iluminación.
     
+::TODO:: Añadir vídeo o GIF del proceso.
 
 ----------
 
 ## 4. LEDs RGB
 
-Los LEDs RGB direccionables son una de las partes más delicadas del montaje.
+Los LEDs RGB direccionables son una de las partes más delicadas del montaje. En el BFS9000 tendrás que soldar LEDs en cada lado del teclado, pero no todos van colocados en la misma cara de la PCB.
+
+Hay dos tipos principales de LEDs:
+
+* **LEDs por tecla**: van soldados en la misma cara que los sockets hotswap, es decir, en la parte inferior de la PCB.
+* **LEDs underglow**: van soldados en la cara superior de la PCB, la misma cara donde se colocan el controlador, los conectores y las teclas.
+
+Todas las posiciones de los LEDs están numeradas en la PCB. Esta numeración no es solo una referencia visual: también indica el orden de la cadena de datos de los LEDs.
+
+La cadena de LEDs sigue este orden:
+
+1. `MLED1` a `MLED29`
+   LEDs de la parte `MAIN` del teclado. Corresponden a la zona principal, donde está la mayor parte de las teclas. Son LEDs por tecla.
+
+2. `MULED1` a `MULED3`
+   LEDs `MAIN UNDERGLOW`. Son los LEDs underglow de la parte principal.
+
+3. `TLED1` a `TLED6`
+   LEDs de la parte `TOP`, correspondientes a las teclas de función.  Son LEDs por tecla.
+
+4. `SLED1` a `SLED22`
+   LEDs de la parte `SIDE`. Son LEDs por tecla de la zona lateral.
+
+5. `SULED1` a `SULED2`
+   LEDs `SIDE UNDERGLOW`. Son los LEDs underglow de la parte lateral.
+
+Por tanto, el orden recomendado de soldadura es:
+
+1. `MLED`
+2. `MULED`
+3. `TLED`
+4. `SLED`
+5. `SULED`
+
+Ese orden coincide con el recorrido de la cadena de datos. Esto es importante para diagnosticar fallos.
+
+Por ejemplo, si sueldas desde `MLED1` hasta `MLED5` y solo se encienden hasta `MLED3`, el problema estará normalmente en `MLED3` o en `MLED4`:
+
+* `MLED3` podría estar encendido, pero no estar enviando correctamente la señal al siguiente LED.
+* `MLED4` podría no estar recibiendo señal, alimentación o masa correctamente.
+* También puede haber una o varias patas mal soldadas en cualquiera de esos dos LEDs.
+
+Cuando una cadena de LEDs se corta, el fallo suele estar en el último LED que funciona o en el primero que deja de funcionar. Por eso es buena idea probar por tramos y no soldar todos los LEDs antes de hacer la primera comprobación.
+
+Si vas a partir el teclado y eliminar la parte `TOP`, ten en cuenta que los LEDs de la parte `SIDE` dejarán de recibir la continuidad de la cadena a través de esa zona. Para que los LEDs `SIDE` funcionen sin la parte `TOP`, tendrás que puentear `J5` y `J6`.
+
+![Puente J5 J6](https://github.com/jguillen-lab/BFS9000/wiki/images/J5-J6-bridge.jpg)
+
+Antes de alimentar la PCB, revisa especialmente:
+
+* orientación de cada LED;
+* puentes de estaño entre pads;
+* patas sin soldar;
+* continuidad de alimentación;
+* continuidad de datos entre el último LED funcional y el primero que no enciende.
+
 
 Antes de soldar:
 
 -   Comprueba el modelo exacto de LED.
     
--   Comprueba la orientación.
-    
+-   Comprueba la orientación de cada LED antes de soldarlo. El punto serigrafiado junto al pad debe coincidir con la pata del LED que tiene el corte diagonal. Además, estos LEDs se sueldan con la parte iluminada mirando hacia abajo; mientras los estás soldando, no verás la cara que emite la luz.
+
 -   Identifica entrada y salida de datos.
     
 -   Revisa el orden de la cadena LED.
-    
+
+![Posición de los LEDs](https://github.com/jguillen-lab/BFS9000/wiki/images/led-position.jpg)
+
 
 Proceso recomendado:
 
@@ -422,6 +505,8 @@ Proceso recomendado:
     
 
 Si un LED está mal orientado o dañado, puede cortar la cadena a partir de ese punto.
+
+::TODO:: Añadir vídeo o GIF del proceso.
 
 ----------
 
@@ -703,7 +788,7 @@ Primera comprobación:
 
 ## 15. Flasheo inicial
 
-La BFS9000 usa firmware QMK/Vial.
+El BFS9000 usa firmware QMK/Vial.
 
 Esta sección debe completarse con el método recomendado para la revisión actual.
 
@@ -749,7 +834,7 @@ Después de flashear:
 
 ## 17. Pruebas por fases
 
-La BFS9000 debe probarse por fases. Esto permite encontrar errores cuando todavía son fáciles de corregir.
+El BFS9000 debe probarse por fases. Esto permite encontrar errores cuando todavía son fáciles de corregir.
 
 ### Prueba de la parte principal
 
