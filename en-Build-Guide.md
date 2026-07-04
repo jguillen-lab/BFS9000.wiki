@@ -3,18 +3,18 @@
 > This page is a work in progress.
 > Before soldering or assembling anything, review the bill of materials and make sure you have the correct PCB revision.
 
-> 🇪🇸 **¿Prefieres leer esto en español?** → [Build-Guide](../es/Build-Guide)
+> 🇪🇸 **¿Prefieres leer esto en español?** → [Build-Guide](es-Build-Guide)
 
 ## Guide index
 
 This build guide is split into several pages:
 
 1. **Build-Guide** (this page) — before you start, tools, identifying the PCB, recommended assembly order
-2. [Soldering](Build-Guide-Soldering) — steps 1-8: PCB inspection through the RP2040 controllers
-3. [First tests](Build-Guide-First-Tests) — steps 9-12: power-on, initial flashing, matrix test, RGB test
-4. [Displays and optional features](Build-Guide-Extras) — steps 13-16: OLED, encoders, touchpad, USB protection
-5. [Mechanical assembly and final tests](Build-Guide-Assembly) — steps 17-20: mechanical assembly, switches/keycaps, staged testing, final checklist
-6. [Troubleshooting](Build-Guide-Troubleshooting) — common issues and fixes
+2. [Soldering](en-Build-Guide-Soldering) — steps 1-8: PCB inspection through the RP2040 controllers
+3. [First tests](en-Build-Guide-First-Tests) — steps 9-12: power-on, initial flashing, matrix test, RGB test
+4. [Displays and optional features](en-Build-Guide-Extras) — steps 13-16: OLED, encoders, touchpad, USB protection
+5. [Mechanical assembly and final tests](en-Build-Guide-Assembly) — steps 17-20: mechanical assembly, switches/keycaps, staged testing, final checklist
+6. [Troubleshooting](en-Build-Guide-Troubleshooting) — common issues and fixes
 
 ---
 
@@ -57,7 +57,7 @@ Before you start:
 
 The bill of materials is kept on a separate page:
 
-* [BOM](https://github.com/jguillen-lab/BFS9000/wiki/en/BOM)
+* [BOM](https://github.com/jguillen-lab/BFS9000/wiki/en-BOM)
 
 It is not duplicated here to avoid maintaining the same information in two different places.
 
@@ -200,13 +200,13 @@ Initial order for each half:
 
 ---
 
-**Next:** [1. Soldering →](Build-Guide-Soldering)
+**Next:** [1. Soldering →](en-Build-Guide-Soldering)
 
 ---
 
 ## Related pages
 
-* [BOM](https://github.com/jguillen-lab/BFS9000/wiki/en/BOM)
+* [BOM](https://github.com/jguillen-lab/BFS9000/wiki/en-BOM)
 * PCB-Notes
 * Case-and-mechanical-parts
 * OLED-displays

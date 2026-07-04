@@ -1,6 +1,6 @@
 # BFS9000 — Guía de montaje: Problemas frecuentes
 
-[← Volver al índice de la Build Guide](Build-Guide)
+[← Volver al índice de la Build Guide](es-Build-Guide)
 
 ---
 
@@ -200,4 +200,4 @@ Comprobaciones:
 
 ---
 
-[← Montaje mecánico y pruebas finales](Build-Guide-Assembly) | [Volver al índice](Build-Guide)
+[← Montaje mecánico y pruebas finales](es-Build-Guide-Assembly) | [Volver al índice](es-Build-Guide)

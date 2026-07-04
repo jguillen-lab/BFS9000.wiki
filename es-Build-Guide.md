@@ -3,18 +3,18 @@
 > Esta página está en desarrollo.
 > Antes de soldar o montar nada, revisa la lista de materiales y comprueba que tienes la revisión correcta de la PCB.
 
-> 🇬🇧 **Prefer to read this in English?** → [Build-Guide](../en/Build-Guide)
+> 🇬🇧 **Prefer to read this in English?** → [Build-Guide](en-Build-Guide)
 
 ## Índice de la guía
 
 Esta guía de montaje está dividida en varias páginas:
 
 1. **Build-Guide** (esta página) — antes de empezar, herramientas, identificar la PCB, orden recomendado de montaje
-2. [Soldadura](Build-Guide-Soldering) — pasos 1-7: inspección de la PCB hasta los controladores RP2040
-3. [Primeras pruebas](Build-Guide-First-Tests) — primera prueba eléctrica, flasheo inicial, comprobación en Vial
-4. [Pantallas y funciones opcionales](Build-Guide-Extras) — OLED, encoders, touchpad, protección USB
-5. [Montaje mecánico y pruebas finales](Build-Guide-Assembly) — montaje mecánico, switches/keycaps, pruebas por fases, checklist final
-6. [Problemas frecuentes](Build-Guide-Troubleshooting) — incidencias habituales y cómo resolverlas
+2. [Soldadura](es-Build-Guide-Soldering) — pasos 1-7: inspección de la PCB hasta los controladores RP2040
+3. [Primeras pruebas](es-Build-Guide-First-Tests) — primera prueba eléctrica, flasheo inicial, comprobación en Vial
+4. [Pantallas y funciones opcionales](es-Build-Guide-Extras) — OLED, encoders, touchpad, protección USB
+5. [Montaje mecánico y pruebas finales](es-Build-Guide-Assembly) — montaje mecánico, switches/keycaps, pruebas por fases, checklist final
+6. [Problemas frecuentes](es-Build-Guide-Troubleshooting) — incidencias habituales y cómo resolverlas
 
 ---
 
@@ -71,7 +71,7 @@ Antes de empezar:
 
 La lista de materiales está en una página separada:
 
--   [BOM.es](https://github.com/jguillen-lab/BFS9000/wiki/es/BOM)
+-   [BOM.es](https://github.com/jguillen-lab/BFS9000/wiki/es-BOM)
     
 
 No se duplica aquí para evitar que la información se desactualice en dos sitios distintos.
@@ -286,13 +286,13 @@ Orden inicial por cada mitad:
 
 ---
 
-**Siguiente:** [1. Soldadura →](Build-Guide-Soldering)
+**Siguiente:** [1. Soldadura →](es-Build-Guide-Soldering)
 
 ---
 
 ## Páginas relacionadas
 
--   [BOM.es](https://github.com/jguillen-lab/BFS9000/wiki/es/BOM)
+-   [BOM.es](https://github.com/jguillen-lab/BFS9000/wiki/es-BOM)
     
 -   PCB-Notes.es
     

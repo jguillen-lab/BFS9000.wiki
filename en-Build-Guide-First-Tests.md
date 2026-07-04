@@ -1,6 +1,6 @@
 # BFS9000 — Build Guide: First tests
 
-[← Back to Build Guide index](Build-Guide)
+[← Back to Build Guide index](en-Build-Guide)
 
 ---
 
@@ -91,4 +91,4 @@ Possible issues at this point:
 
 ---
 
-[← Soldering](Build-Guide-Soldering) | [Back to index](Build-Guide) | [Displays and optional features →](Build-Guide-Extras)
+[← Soldering](en-Build-Guide-Soldering) | [Back to index](en-Build-Guide) | [Displays and optional features →](en-Build-Guide-Extras)

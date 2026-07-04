@@ -1,6 +1,6 @@
 # BFS9000 — Build Guide: Mechanical assembly and final tests
 
-[← Back to Build Guide index](Build-Guide)
+[← Back to Build Guide index](en-Build-Guide)
 
 ---
 
@@ -115,4 +115,4 @@ Before considering the build finished:
 
 ---
 
-[← Displays and optional features](Build-Guide-Extras) | [Back to index](Build-Guide) | [Troubleshooting →](Build-Guide-Troubleshooting)
+[← Displays and optional features](en-Build-Guide-Extras) | [Back to index](en-Build-Guide) | [Troubleshooting →](en-Build-Guide-Troubleshooting)

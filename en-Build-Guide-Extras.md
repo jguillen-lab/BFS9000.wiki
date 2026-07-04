@@ -1,6 +1,6 @@
 # BFS9000 — Build Guide: Displays and optional features
 
-[← Back to Build Guide index](Build-Guide)
+[← Back to Build Guide index](en-Build-Guide)
 
 ---
 
@@ -75,4 +75,4 @@ Before soldering:
 
 ---
 
-[← First tests](Build-Guide-First-Tests) | [Back to index](Build-Guide) | [Mechanical assembly and final tests →](Build-Guide-Assembly)
+[← First tests](en-Build-Guide-First-Tests) | [Back to index](en-Build-Guide) | [Mechanical assembly and final tests →](en-Build-Guide-Assembly)

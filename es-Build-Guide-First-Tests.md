@@ -1,6 +1,6 @@
 # BFS9000 — Guía de montaje: Primeras pruebas
 
-[← Volver al índice de la Build Guide](Build-Guide)
+[← Volver al índice de la Build Guide](es-Build-Guide)
 
 ---
 
@@ -76,4 +76,4 @@ Después de flashear:
 
 ---
 
-[← Soldadura](Build-Guide-Soldering) | [Volver al índice](Build-Guide) | [Pantallas y funciones opcionales →](Build-Guide-Extras)
+[← Soldadura](es-Build-Guide-Soldering) | [Volver al índice](es-Build-Guide) | [Pantallas y funciones opcionales →](es-Build-Guide-Extras)

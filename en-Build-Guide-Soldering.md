@@ -1,6 +1,6 @@
 # BFS9000 — Build Guide: Soldering
 
-[← Back to Build Guide index](Build-Guide)
+[← Back to Build Guide index](en-Build-Guide)
 
 ### On this page
 
@@ -277,4 +277,4 @@ Do not connect the keyboard over USB yet if you have not checked for possible sh
 
 ---
 
-[Back to index](Build-Guide) | [First tests →](Build-Guide-First-Tests)
+[Back to index](en-Build-Guide) | [First tests →](en-Build-Guide-First-Tests)

@@ -1,6 +1,6 @@
 # BFS9000 — BOM / Lista de materiales
 
-> 🇬🇧 **Prefer to read this in English?** → [BOM](../en/BOM)
+> 🇬🇧 **Prefer to read this in English?** → [BOM](en-BOM)
 
 Esta página recoge la lista inicial de materiales necesarios para montar el teclado **BFS9000**.
 

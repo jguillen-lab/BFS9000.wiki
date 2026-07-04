@@ -1,6 +1,6 @@
 # BFS9000 — Guía de montaje: Montaje mecánico y pruebas finales
 
-[← Volver al índice de la Build Guide](Build-Guide)
+[← Volver al índice de la Build Guide](es-Build-Guide)
 
 ---
 
@@ -149,4 +149,4 @@ Antes de dar el montaje por terminado:
 
 ---
 
-[← Pantallas y funciones opcionales](Build-Guide-Extras) | [Volver al índice](Build-Guide) | [Problemas frecuentes →](Build-Guide-Troubleshooting)
+[← Pantallas y funciones opcionales](es-Build-Guide-Extras) | [Volver al índice](es-Build-Guide) | [Problemas frecuentes →](es-Build-Guide-Troubleshooting)

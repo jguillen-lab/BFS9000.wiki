@@ -1,6 +1,6 @@
 # BFS9000 — Guía de montaje: Pantallas y funciones opcionales
 
-[← Volver al índice de la Build Guide](Build-Guide)
+[← Volver al índice de la Build Guide](es-Build-Guide)
 
 ---
 
@@ -100,4 +100,4 @@ Antes de soldar:
 
 ---
 
-[← Primeras pruebas](Build-Guide-First-Tests) | [Volver al índice](Build-Guide) | [Montaje mecánico y pruebas finales →](Build-Guide-Assembly)
+[← Primeras pruebas](es-Build-Guide-First-Tests) | [Volver al índice](es-Build-Guide) | [Montaje mecánico y pruebas finales →](es-Build-Guide-Assembly)

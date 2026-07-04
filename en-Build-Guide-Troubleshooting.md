@@ -1,6 +1,6 @@
 # BFS9000 — Build Guide: Troubleshooting
 
-[← Back to Build Guide index](Build-Guide)
+[← Back to Build Guide index](en-Build-Guide)
 
 ---
 
@@ -139,4 +139,4 @@ Checks:
 
 ---
 
-[← Mechanical assembly and final tests](Build-Guide-Assembly) | [Back to index](Build-Guide)
+[← Mechanical assembly and final tests](en-Build-Guide-Assembly) | [Back to index](en-Build-Guide)

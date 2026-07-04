@@ -1,6 +1,6 @@
 # BFS9000 — Guía de montaje: Soldadura
 
-[← Volver al índice de la Build Guide](Build-Guide)
+[← Volver al índice de la Build Guide](es-Build-Guide)
 
 ### En esta página
 
@@ -308,4 +308,4 @@ No conectes todavía por USB si no has revisado antes posibles cortos entre alim
 
 ---
 
-[Volver al índice](Build-Guide) | [Primeras pruebas →](Build-Guide-First-Tests)
+[Volver al índice](es-Build-Guide) | [Primeras pruebas →](es-Build-Guide-First-Tests)

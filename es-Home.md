@@ -1,6 +1,6 @@
 # Wiki de BFS9000
 
-> 🇬🇧 **Prefer to read this in English?** → [Home](../en/Home)
+> 🇬🇧 **Prefer to read this in English?** → [Home](en-Home)
 
 Bienvenido a la Wiki de **BFS9000**.
 
@@ -22,8 +22,8 @@ El objetivo de esta Wiki es documentar el proyecto de forma práctica: qué piez
 
 ### Hardware
 
-- [Lista de materiales (BOM)](BOM)
-- [Guía de montaje](Build-Guide)
+- [Lista de materiales (BOM)](es-BOM)
+- [Guía de montaje](es-Build-Guide)
 - Notas de la PCB — próximamente
 - Carcasa y piezas mecánicas — próximamente
 - Pantallas OLED — próximamente
