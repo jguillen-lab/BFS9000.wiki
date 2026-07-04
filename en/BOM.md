@@ -1,6 +1,6 @@
 # BFS9000 — BOM / Bill of Materials
 
-> 🇪🇸 **¿Prefieres leer esto en español?** → [BOM.es](BOM.es)
+> 🇪🇸 **¿Prefieres leer esto en español?** → [BOM.es](../es/BOM)
 
 This page contains the initial bill of materials required to build the **BFS9000** keyboard.
 

@@ -1,19 +1,12 @@
 # Wiki de BFS9000
 
-> 🇬🇧 **Prefer to read this in English?** → [Home](Home)
+> 🇬🇧 **Prefer to read this in English?** → [Home](../en/Home)
 
 Bienvenido a la Wiki de **BFS9000**.
 
 Esta Wiki recoge la documentación de montaje, la lista de materiales, las notas de ensamblaje y las referencias principales del proyecto.
 
 La idea es que esta página sirva como índice general, especialmente útil si llegas aquí desde el QR incluido en la PCB.
-
----
-
-## Empezar por aquí
-
-- [BOM / Lista de materiales](BOM.es)
-- [BOM / Bill of Materials](BOM)
 
 ---
 
@@ -29,8 +22,8 @@ El objetivo de esta Wiki es documentar el proyecto de forma práctica: qué piez
 
 ### Hardware
 
-- [BOM / Lista de materiales](BOM.es)
-- Guía de montaje — próximamente
+- [Lista de materiales (BOM)](BOM)
+- [Guía de montaje](Build-Guide)
 - Notas de la PCB — próximamente
 - Carcasa y piezas mecánicas — próximamente
 - Pantallas OLED — próximamente
