@@ -6,5 +6,5 @@ Bienvenido. Esta wiki está disponible en los siguientes idiomas. Elige uno para
 
 ---
 
-- 🇬🇧 **[English](en/Home)**
-- 🇪🇸 **[Español](es/Home)**
+- 🇬🇧 **[English](en/Home.md)**
+- 🇪🇸 **[Español](es/Home.md)**
