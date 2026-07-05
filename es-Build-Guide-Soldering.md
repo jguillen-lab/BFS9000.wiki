@@ -63,7 +63,17 @@ Proceso recomendado:
     
 **Vídeos del proceso** (toca una miniatura para abrir la versión en alta resolución):
 
-[![Doblar los diodos](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/00-bend-the-diodes.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/00-bend-the-diodes.webp) [![Insertar los diodos](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/01-insert-the-diodes.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/01-insert-the-diodes.webp) [![Soldar los diodos](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/02-solder-the-diodes.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/02-solder-the-diodes.webp) [![Soldar el diodo D31](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/03-solder-diode-d31.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/03-solder-diode-d31.webp)
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/00-bend-the-diodes.webp" width="100%" alt="Doblar los diodos">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/00-bend-the-diodes.webp)
+*Doblar los diodos*
+
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/01-insert-the-diodes.webp" width="100%" alt="Insertar los diodos">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/01-insert-the-diodes.webp)
+*Insertar los diodos*
+
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/02-solder-the-diodes.webp" width="100%" alt="Soldar los diodos">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/02-solder-the-diodes.webp)
+*Soldar los diodos*
+
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/03-solder-diode-d31.webp" width="100%" alt="Soldar el diodo D31">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/03-solder-diode-d31.webp)
+*Soldar el diodo D31*
 
 Después de soldar, revisa:
 
@@ -125,7 +135,11 @@ Proceso recomendado:
     
 **Vídeos del proceso** (toca una miniatura para abrir la versión en alta resolución):
 
-[![Soldar las resistencias](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/04-solder-the-resistors.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/04-solder-the-resistors.webp) [![Soldar el condensador](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/05-solder-the-capacitor.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/05-solder-the-capacitor.webp)
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/04-solder-the-resistors.webp" width="100%" alt="Soldar las resistencias">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/04-solder-the-resistors.webp)
+*Soldar las resistencias*
+
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/05-solder-the-capacitor.webp" width="100%" alt="Soldar el condensador">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/05-solder-the-capacitor.webp)
+*Soldar el condensador*
 
 ---
 
@@ -218,7 +232,8 @@ Si un LED está mal orientado o dañado, puede cortar la cadena a partir de ese 
 
 **Vídeos del proceso** (toca una miniatura para abrir la versión en alta resolución):
 
-[![Soldar los LEDs](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/06-solder-the-leds.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/06-solder-the-leds.webp)
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/06-solder-the-leds.webp" width="100%" alt="Soldar los LEDs">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/06-solder-the-leds.webp)
+*Soldar los LEDs*
 
 ---
 
@@ -254,7 +269,8 @@ Un socket mal soldado puede provocar que una tecla falle de forma intermitente.
 
 **Vídeos del proceso** (toca una miniatura para abrir la versión en alta resolución):
 
-[![Soldar los sockets hotswap](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/07-solder-the-hotswap-sockets.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/07-solder-the-hotswap-sockets.webp)
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/07-solder-the-hotswap-sockets.webp" width="100%" alt="Soldar los sockets hotswap">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/07-solder-the-hotswap-sockets.webp)
+*Soldar los sockets hotswap*
 
 ---
 
@@ -286,7 +302,20 @@ Proceso recomendado:
 
 **Vídeos del proceso** (toca una miniatura para abrir la versión en alta resolución):
 
-[![Soldar las tiras de pines de 2.54 mm (20p)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/08-solder-the-2-54mm-pin-headers-20p.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/08-solder-the-2-54mm-pin-headers-20p.webp) [![Soldar las tiras de pines de 2.54 mm (4p)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/09-solder-the-2-54mm-pin-headers-4p.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/09-solder-the-2-54mm-pin-headers-4p.webp) [![Soldar el conector TRRS](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/10-solder-the-trrs-connector.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/10-solder-the-trrs-connector.webp) [![Soldar el encoder](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/11-solder-the-encoder.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/11-solder-the-encoder.webp) [![Soldar el jumper](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/12-solder-the-jumper.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/12-solder-the-jumper.webp)
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/08-solder-the-2-54mm-pin-headers-20p.webp" width="100%" alt="Soldar las tiras de pines de 2.54 mm (20p)">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/08-solder-the-2-54mm-pin-headers-20p.webp)
+*Soldar las tiras de pines de 2.54 mm (20p)*
+
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/09-solder-the-2-54mm-pin-headers-4p.webp" width="100%" alt="Soldar las tiras de pines de 2.54 mm (4p)">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/09-solder-the-2-54mm-pin-headers-4p.webp)
+*Soldar las tiras de pines de 2.54 mm (4p)*
+
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/10-solder-the-trrs-connector.webp" width="100%" alt="Soldar el conector TRRS">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/10-solder-the-trrs-connector.webp)
+*Soldar el conector TRRS*
+
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/11-solder-the-encoder.webp" width="100%" alt="Soldar el encoder">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/11-solder-the-encoder.webp)
+*Soldar el encoder*
+
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/12-solder-the-jumper.webp" width="100%" alt="Soldar el jumper">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/12-solder-the-jumper.webp)
+*Soldar el jumper*
 
 ---
 
@@ -322,7 +351,14 @@ No conectes todavía por USB si no has revisado antes posibles cortos entre alim
 
 **Vídeos del proceso** (toca una miniatura para abrir la versión en alta resolución):
 
-[![Quitar las patas sobrantes](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/13-remove-the-pins.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/13-remove-the-pins.webp) [![Preparar el controlador para soldarlo](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/14-prepare-the-controller-for-soldering.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/14-prepare-the-controller-for-soldering.webp) [![Soldar el controlador](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/15-solder-the-controller.webp)](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/15-solder-the-controller.webp)
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/13-remove-the-pins.webp" width="100%" alt="Quitar las patas sobrantes">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/13-remove-the-pins.webp)
+*Quitar las patas sobrantes*
+
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/14-prepare-the-controller-for-soldering.webp" width="100%" alt="Preparar el controlador para soldarlo">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/14-prepare-the-controller-for-soldering.webp)
+*Preparar el controlador para soldarlo*
+
+[<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/15-solder-the-controller.webp" width="100%" alt="Soldar el controlador">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/15-solder-the-controller.webp)
+*Soldar el controlador*
 
 ---
 
