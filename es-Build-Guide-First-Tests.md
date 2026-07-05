@@ -34,22 +34,28 @@ Primera comprobación:
 
 El BFS9000 usa firmware QMK/Vial.
 
-Esta sección debe completarse con el método recomendado para la revisión actual.
+Solo se puede flashear la mitad de la RP2040 que esté conectada por USB en ese momento. Por eso el proceso se repite una vez por cada mitad: conecta una, ponla en modo bootloader, fláshala, desconéctala, conecta la otra mitad y repite.
 
-Pendiente de documentar:
+**Cómo entrar en modo bootloader:**
 
--   nombre exacto del target QMK;
-    
--   método para entrar en bootloader;
-    
--   comando de compilación;
-    
--   comando de flasheo;
-    
--   archivo de firmware precompilado, si se proporciona;
-    
--   diferencias entre mitades, si aplica.
-    
+-   **Método universal** (funciona siempre, incluso si el controlador está en blanco): mantén pulsado el botón **BOOT**, pulsa y suelta **RST**, y después suelta **BOOT**.
+-   **Una vez ya tienes firmware flasheado**: basta con pulsar el botón **USR**.
+-   **Si usas mi keymap**: también puedes entrar en bootloader con una combinación de teclas, sin tocar ningún botón físico.
+
+**Proceso de flasheo:**
+
+1.  Conecta por USB únicamente la mitad que vas a flashear.
+2.  Ponla en modo bootloader (ver arriba).
+3.  La RP2040 aparecerá como una unidad de almacenamiento USB (`RPI-RP2`).
+4.  Copia el archivo de firmware (`.uf2`) correspondiente a esa mitad a la unidad. El controlador se reiniciará solo en cuanto termine de copiarse.
+5.  Desconecta esa mitad, conecta la otra y repite el proceso.
+
+**De dónde sacar el firmware:**
+
+-   Firmware precompilado (`.uf2`), listo para copiar: [firmware/releases](https://github.com/jguillen-lab/BFS9000/tree/main/firmware/releases)
+-   Código fuente, para compilarlo tú mismo: [keyboards/jguillen_lab/bfs9000](https://github.com/jguillen-lab/BFS9000/tree/main/firmware/vial-qmk/keyboards/jguillen_lab/bfs9000)
+-   Mi keymap, para importar directamente desde Vial: [jguillen.vil](https://github.com/jguillen-lab/BFS9000/blob/main/firmware/jguillen.vil)
+-   Todo lo relacionado con firmware: [firmware/](https://github.com/jguillen-lab/BFS9000/tree/main/firmware)
 
 ---
 

@@ -26,16 +26,28 @@ First check:
 
 The BFS9000 uses QMK/Vial firmware.
 
-This section must be completed with the recommended method for the current revision.
+You can only flash the RP2040 half that is currently connected via USB. Because of this, the process is repeated once per half: connect one half, put it into bootloader mode, flash it, disconnect it, connect the other half, and repeat.
 
-To be documented:
+**How to enter bootloader mode:**
 
-* exact QMK target name;
-* method to enter bootloader mode;
-* build command;
-* flashing command;
-* prebuilt firmware file, if provided;
-* differences between halves, if applicable.
+* **Universal method** (always works, even on a blank controller): hold down the **BOOT** button, press and release **RST**, then release **BOOT**.
+* **Once firmware is already flashed**: just press the **USR** button.
+* **If you use my keymap**: you can also enter bootloader mode with a key combination, without touching any physical button.
+
+**Flashing process:**
+
+1. Connect only the half you are about to flash via USB.
+2. Put it into bootloader mode (see above).
+3. The RP2040 will show up as a USB mass storage device (`RPI-RP2`).
+4. Copy the `.uf2` firmware file for that half onto the drive. The controller reboots on its own as soon as the copy finishes.
+5. Disconnect that half, connect the other one, and repeat the process.
+
+**Where to get the firmware:**
+
+* Prebuilt firmware (`.uf2`), ready to copy: [firmware/releases](https://github.com/jguillen-lab/BFS9000/tree/main/firmware/releases)
+* Source code, to build it yourself: [keyboards/jguillen_lab/bfs9000](https://github.com/jguillen-lab/BFS9000/tree/main/firmware/vial-qmk/keyboards/jguillen_lab/bfs9000)
+* My keymap, to import directly from Vial: [jguillen.vil](https://github.com/jguillen-lab/BFS9000/blob/main/firmware/jguillen.vil)
+* Everything firmware-related: [firmware/](https://github.com/jguillen-lab/BFS9000/tree/main/firmware)
 
 ---
 
