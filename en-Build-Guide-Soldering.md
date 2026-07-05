@@ -15,6 +15,10 @@
 
 ---
 
+🎥 The soldering process clips below were recorded together with **Óscar López** — thank you!
+
+---
+
 ## 1. Initial PCB inspection
 
 Before soldering:

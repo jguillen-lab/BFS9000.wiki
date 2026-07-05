@@ -14,6 +14,10 @@
 
 ---
 
+🎥 Los vídeos del proceso de soldadura que aparecen a continuación se grabaron junto con **Óscar López** — ¡gracias!
+
+---
+
 ## 1. Inspección inicial de la PCB
 
 Antes de soldar:
