@@ -42,6 +42,10 @@ Adicionalmente hay que soldar el Diodo Schottky D31 (cerca del lugar en el que v
 
 ![Diodo Schottky D31](https://github.com/jguillen-lab/BFS9000/wiki/images/diode-D31.jpg)
 
+Ten en cuenta que algunos diodos quedan situados en el mismo espacio que un estabilizador. En esos casos tienes dos opciones: soldar el diodo por la cara contraria a la habitual (la cara del componente de la PCB), o soldarlo como siempre pero cortando bien el sobrante de estaño para que la PCB quede completamente plana. Si no lo tienes en cuenta, el estabilizador no quedará recto y te dará problemas con esas teclas. Yo, al final, aunque no es lo habitual, estoy soldando todos los diodos por la cara en la que se ve el diodo... aunque en los vídeos lo hago como se hace convencionalmente.
+
+![Soldadura de un diodo que comparte espacio con un estabilizador](https://github.com/jguillen-lab/BFS9000/wiki/images/stabilizer-and-through-hole-component-soldering.jpg)
+
 Antes de soldar:
 
 -   Localiza la marca de orientación en la PCB.

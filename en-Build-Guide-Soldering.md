@@ -64,6 +64,10 @@ You also need to solder the Schottky diode `D31`, located near the RP2040 area. 
 
 ![Schottky diode D31](https://github.com/jguillen-lab/BFS9000/wiki/images/diode-D31.jpg)
 
+Keep in mind that some diodes share their spot with a stabilizer. In that case you have two options: solder the diode on the opposite side of the PCB from usual (the component side), or solder it on the usual side but carefully trim the excess solder so the PCB stays completely flat. If you skip this, the stabilizer will not sit straight and you will end up with problems on those keys. In the end, even though it's not the usual way, I solder all my own diodes on the side where the diode itself is visible... although in the videos I do it the conventional way.
+
+![Soldering a diode that shares its spot with a stabilizer](https://github.com/jguillen-lab/BFS9000/wiki/images/stabilizer-and-through-hole-component-soldering.jpg)
+
 Before soldering:
 
 * Locate the orientation mark on the PCB.
