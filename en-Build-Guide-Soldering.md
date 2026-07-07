@@ -4,14 +4,13 @@
 
 ### On this page
 
-- [1. Initial PCB inspection](#1-initial-pcb-inspection)
-- [2. Half identification resistor](#2-half-identification-resistor)
-- [3. Diodes](#3-diodes)
-- [4. Resistors and small components](#4-resistors-and-small-components)
-- [5. RGB LEDs](#5-rgb-leds)
-- [6. Hot-swap sockets](#6-hot-swap-sockets)
-- [7. Connectors](#7-connectors)
-- [8. RP2040 controllers](#8-rp2040-controllers)
+- [1. Initial PCB inspection](#user-content-1-initial-pcb-inspection)
+- [2. Diodes](#user-content-2-diodes)
+- [3. Resistors and small components](#user-content-3-resistors-and-small-components)
+- [4. RGB LEDs](#user-content-4-rgb-leds)
+- [5. Hot-swap sockets](#user-content-5-hot-swap-sockets)
+- [6. Connectors](#user-content-6-connectors)
+- [7. RP2040 controllers](#user-content-7-rp2040-controllers)
 
 ---
 
@@ -32,25 +31,7 @@ Do not power the PCB yet if you see any obvious damage.
 
 ---
 
-## 2. Half identification resistor
-
-The firmware identifies which half of the keyboard each PCB is by reading the soldered identification resistor.
-
-Before soldering it:
-
-* Decide whether this PCB will be used as the right half or the left half.
-* Make sure both PCBs are placed in their natural keyboard position.
-* Check the correct footprint before soldering.
-* Use `RIGHT_HAND1` for the right half.
-* Use `LEFT_HAND1` for the left half.
-
-The resistor itself has no polarity, so its physical orientation does not matter. What matters is soldering it in the correct position for the side you want that PCB to become.
-
-> If you want to use a different side-detection method, you will need to modify the firmware.
-
----
-
-## 3. Diodes
+## 2. Diodes
 
 Diodes are directional components. Installing them backwards may cause a key, row or column not to work correctly.
 
@@ -105,7 +86,7 @@ After soldering, check:
 
 ---
 
-## 4. Resistors and small components
+## 3. Resistors and small components
 
 You need to solder three resistors per PCB:
 
@@ -156,7 +137,7 @@ Recommended process:
 
 ---
 
-## 5. RGB LEDs
+## 4. RGB LEDs
 
 The addressable RGB LEDs are one of the most delicate parts of the build. On the BFS9000, you need to solder LEDs on each side of the keyboard, but not all of them are placed on the same side of the PCB.
 
@@ -240,7 +221,7 @@ A wrongly oriented or damaged LED may break the chain from that point onwards.
 
 ---
 
-## 6. Hot-swap sockets
+## 5. Hot-swap sockets
 
 Hot-swap sockets allow switches to be installed without soldering them directly.
 
@@ -268,7 +249,7 @@ A poorly soldered socket may cause an intermittent key failure.
 
 ---
 
-## 7. Connectors
+## 6. Connectors
 
 This section covers external connectors and connectors between keyboard parts.
 
@@ -305,7 +286,7 @@ Recommended process:
 
 ---
 
-## 8. RP2040 controllers
+## 7. RP2040 controllers
 
 The controllers are a critical part of the build.
 

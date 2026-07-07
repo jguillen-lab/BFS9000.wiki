@@ -4,13 +4,13 @@
 
 ### En esta página
 
-- [1. Inspección inicial de la PCB](#1-inspección-inicial-de-la-pcb)
-- [2. Diodos](#2-diodos)
-- [3. Resistencias y componentes pequeños](#3-resistencias-y-componentes-pequeños)
-- [4. LEDs RGB](#4-leds-rgb)
-- [5. Sockets hotswap](#5-sockets-hotswap)
-- [6. Conectores](#6-conectores)
-- [7. Controladores RP2040](#7-controladores-rp2040)
+- [1. Inspección inicial de la PCB](#user-content-1-inspección-inicial-de-la-pcb)
+- [2. Diodos](#user-content-2-diodos)
+- [3. Resistencias y componentes pequeños](#user-content-3-resistencias-y-componentes-pequeños)
+- [4. LEDs RGB](#user-content-4-leds-rgb)
+- [5. Sockets hotswap](#user-content-5-sockets-hotswap)
+- [6. Conectores](#user-content-6-conectores)
+- [7. Controladores RP2040](#user-content-7-controladores-rp2040)
 
 ---
 
