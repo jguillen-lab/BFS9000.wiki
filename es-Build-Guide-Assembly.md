@@ -4,7 +4,7 @@
 
 ---
 
-## 12. Montaje mecánico
+## 15. Montaje mecánico
 
 Antes de cerrar el teclado:
 
@@ -76,7 +76,7 @@ Los espaciadores que usarás para los elevadores son de **10 mm**. Consulta la f
 
 ![Elevador de pantalla](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_riser.jpg)
 
-El conjunto debe quedar montado así (los tornillos usados aquí son de **10 mm**, se necesitan **6 en total**, [enlace de compra](https://s.click.aliexpress.com/e/_c3DSDHS3), ver [BOM.es](es-BOM)):
+El conjunto debe quedar montado así:
 
 ![Elevadores de pantalla montados](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_separator_d.jpg)
 
@@ -117,9 +117,9 @@ Con todos los tornillos ya apretados, coloca el separador de **3 mm en acero ino
 
 ---
 
-## 13. Switches y keycaps
+## 16. Switches y keycaps
 
-Antes de insertar switches:
+Antes de insertar el resto de switches:
 
 -   Comprueba que los sockets hotswap están bien sujetos.
     
@@ -130,17 +130,13 @@ Antes de insertar switches:
 -   Revisa que las patas no se doblan.
     
 
-Proceso recomendado:
+Ya deberías tener colocados los switches guía de las esquinas y el centro (ver el apartado anterior, «Montaje mecánico»). A partir de ahí:
 
-1.  Coloca algunos switches en las esquinas.
+1.  Inserta el resto de switches.
     
-2.  Comprueba que la placa queda alineada.
+2.  Revisa por detrás que todos han entrado correctamente.
     
-3.  Inserta el resto de switches.
-    
-4.  Revisa por detrás que todos han entrado correctamente.
-    
-5.  Coloca keycaps.
+3.  Coloca keycaps.
     
 
 ---

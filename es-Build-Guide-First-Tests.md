@@ -4,7 +4,7 @@
 
 ---
 
-## 14. Primera prueba eléctrica
+## 8. Primera prueba eléctrica
 
 Antes de conectar el teclado al PC principal:
 
@@ -30,7 +30,7 @@ Primera comprobación:
 
 ---
 
-## 15. Flasheo inicial
+## 9. Flasheo inicial
 
 El BFS9000 usa firmware QMK/Vial.
 
@@ -59,7 +59,7 @@ Solo se puede flashear la mitad de la RP2040 que esté conectada por USB en ese 
 
 ---
 
-## 16. Comprobación en Vial
+## 10. Comprobación en Vial
 
 Después de flashear:
 

@@ -11,9 +11,9 @@ Esta guía de montaje está dividida en varias páginas:
 
 1. **Build-Guide** (esta página) — antes de empezar, herramientas, identificar la PCB, orden recomendado de montaje
 2. [Soldadura](es-Build-Guide-Soldering) — pasos 1-7: inspección de la PCB hasta los controladores RP2040
-3. [Primeras pruebas](es-Build-Guide-First-Tests) — primera prueba eléctrica, flasheo inicial, comprobación en Vial
-4. [Pantallas y funciones opcionales](es-Build-Guide-Extras) — OLED, encoders, touchpad, protección USB
-5. [Montaje mecánico y pruebas finales](es-Build-Guide-Assembly) — montaje mecánico, switches/keycaps, pruebas por fases, checklist final
+3. [Primeras pruebas](es-Build-Guide-First-Tests) — pasos 8-10: primera prueba eléctrica, flasheo inicial, comprobación en Vial
+4. [Pantallas y funciones opcionales](es-Build-Guide-Extras) — pasos 11-14: OLED, encoders, touchpad, protección USB
+5. [Montaje mecánico y pruebas finales](es-Build-Guide-Assembly) — pasos 15-18: montaje mecánico, switches/keycaps, pruebas por fases, checklist final
 6. [Problemas frecuentes](es-Build-Guide-Troubleshooting) — incidencias habituales y cómo resolverlas
 
 ---

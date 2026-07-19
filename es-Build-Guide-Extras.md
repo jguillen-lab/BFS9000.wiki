@@ -4,7 +4,7 @@
 
 ---
 
-## 8. Pantallas OLED
+## 11. Pantallas OLED
 
 La pantalla OLED es opcional si tu configuración la usa.
 
@@ -34,7 +34,7 @@ Proceso recomendado:
 
 ---
 
-## 9. Encoders
+## 12. Encoders
 
 Si tu configuración incluye encoders, móntalos después de los componentes bajos y antes del cierre mecánico definitivo.
 
@@ -62,7 +62,7 @@ Proceso recomendado:
 
 ---
 
-## 10. Touchpad opcional
+## 13. Touchpad opcional
 
 El touchpad es una función opcional y puede requerir componentes específicos.
 
@@ -85,7 +85,7 @@ Antes de montarlo:
 
 ---
 
-## 11. Protección USB opcional
+## 14. Protección USB opcional
 
 Si tu configuración incluye protección USB, móntala solo si tienes claro qué componentes corresponden a tu revisión.
 
