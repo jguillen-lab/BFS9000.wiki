@@ -10,10 +10,10 @@
 This build guide is split into several pages:
 
 1. **Build-Guide** (this page) — before you start, tools, identifying the PCB, recommended assembly order
-2. [Soldering](en-Build-Guide-Soldering) — steps 1-8: PCB inspection through the RP2040 controllers
-3. [First tests](en-Build-Guide-First-Tests) — steps 9-12: power-on, initial flashing, matrix test, RGB test
-4. [Displays and optional features](en-Build-Guide-Extras) — steps 13-16: OLED, encoders, touchpad, USB protection
-5. [Mechanical assembly and final tests](en-Build-Guide-Assembly) — steps 17-20: mechanical assembly, switches/keycaps, staged testing, final checklist
+2. [Soldering](en-Build-Guide-Soldering) — steps 1-7: PCB inspection through the RP2040 controllers
+3. [First tests](en-Build-Guide-First-Tests) — steps 8-11: power-on, initial flashing, matrix test, RGB test
+4. [Displays and optional features](en-Build-Guide-Extras) — steps 12-15: OLED, encoders, touchpad, USB protection
+5. [Mechanical assembly and final tests](en-Build-Guide-Assembly) — steps 16-19: mechanical assembly, switches/keycaps, staged testing, final checklist
 6. [Troubleshooting](en-Build-Guide-Troubleshooting) — common issues and fixes
 
 ---

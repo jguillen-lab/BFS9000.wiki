@@ -4,7 +4,7 @@
 
 ---
 
-## 9. First electrical test
+## 8. First electrical test
 
 Before connecting the keyboard to your main PC:
 
@@ -22,7 +22,7 @@ First check:
 
 ---
 
-## 10. Initial flashing
+## 9. Initial flashing
 
 The BFS9000 uses QMK/Vial firmware.
 
@@ -51,7 +51,7 @@ You can only flash the RP2040 half that is currently connected via USB. Because 
 
 ---
 
-## 11. Matrix test in Vial
+## 10. Matrix test in Vial
 
 After flashing, test the matrix before moving on.
 
@@ -77,7 +77,7 @@ Do not continue with the next assembly stage until the full matrix for that half
 
 ---
 
-## 12. RGB LED test
+## 11. RGB LED test
 
 After the matrix test, check the RGB LEDs for the current half.
 

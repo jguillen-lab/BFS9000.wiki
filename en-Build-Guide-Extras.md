@@ -4,7 +4,7 @@
 
 ---
 
-## 13. OLED displays
+## 12. OLED displays
 
 The OLED display is optional if your configuration uses one.
 
@@ -25,7 +25,7 @@ Recommended process:
 
 ---
 
-## 14. Encoders
+## 13. Encoders
 
 If your configuration includes encoders, install them after the low-profile components and before the final mechanical closure.
 
@@ -45,7 +45,7 @@ Recommended process:
 
 ---
 
-## 15. Optional touchpad
+## 14. Optional touchpad
 
 The touchpad is an optional feature and may require specific components.
 
@@ -63,7 +63,7 @@ Before installing it:
 
 ---
 
-## 16. Optional USB protection
+## 15. Optional USB protection
 
 If your configuration includes USB protection, install it only if you are sure which components match your revision.
 
