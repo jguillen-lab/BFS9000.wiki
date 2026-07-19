@@ -41,8 +41,8 @@ La tabla incluye el nombre técnico de cada componente y un nombre más coloquia
 | DUROCK MX Hotswap PCB | Sockets hot-swap para switches MX | 114 | [AliExpress](https://s.click.aliexpress.com/e/_c4cyYCXZ) | No | Permiten cambiar switches sin desoldar. |
 | Separador M2 10mm | Separadores / espaciadores M2 | 28 | [AliExpress](https://s.click.aliexpress.com/e/_c39UcRWL) | No | Para montar las capas del teclado. |
 | Tuerca roscada M2 4mm | Insertos / tuercas M2 | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c2zOkHYB) | No | — |
-| Tornillo M2 acero inoxidable 304 de 3mm | Tornillos M2 cortos | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c4WWo0jp) | No | Tornillos de 3 mm. |
 | Tornillo M2 acero inoxidable 304 de 5mm | Tornillos M2 | 28 | [AliExpress](https://s.click.aliexpress.com/e/_c4WWo0jp) | No | Tornillos de 5 mm. |
+| Tornillo M2 acero inoxidable 304 de 10mm | Tornillos M2 largos | 6 | [AliExpress](https://s.click.aliexpress.com/e/_c3DSDHS3) | No | Tornillos de 10 mm, usados para montar los elevadores de pantalla. |
 | Resistencia 1/4 2.2k | Resistencias de 2,2 kΩ | 6 | [AliExpress](https://s.click.aliexpress.com/e/_c3jx2mqR) | No | Resistencias through-hole de 1/4 W. |
 
 ---

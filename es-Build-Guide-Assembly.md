@@ -19,22 +19,101 @@ Antes de cerrar el teclado:
 -   Prueba el encaje de placas, separadores y tornillos sin forzar.
     
 
-Proceso recomendado:
+### Placas necesarias
 
-1.  Coloca separadores.
-    
-2.  Presenta la PCB.
-    
-3.  Presenta placa superior o inferior, si aplica.
-    
-4.  Comprueba alineación.
-    
-5.  Atornilla sin apretar del todo.
-    
-6.  Ajusta posición.
-    
-7.  Aprieta progresivamente.
-    
+Lo primero es tener todas las placas necesarias. Puedes imprimirlas en 3D o mandarlas a cortar por láser, CNC, etc. Las encontrarás en:
+
+[`hardware/enclosures/rev0.4`](https://github.com/jguillen-lab/BFS9000/tree/main/hardware/enclosures/rev0.4)
+
+Ahí encontrarás tres versiones distintas de carcasa:
+
+-   **A_\*** — placas seccionables (versión modular).
+-   **B_\*** — placas para la versión completa del teclado, sin ventana.
+-   **C_\*** — placas para la versión completa del teclado, con ventana para ver la serigrafía.
+
+Dentro de cada una de estas versiones hay dos variantes de placa inferior: una estándar y otra preparada para el TPS65. Además, encontrarás por separado:
+
+-   Los ficheros para corte por láser de la **placa inferior**, pensada para cortarse en **3 mm**.
+-   Los ficheros de la **placa de switches**, pensada para cortarse en **1.5 mm o 2.0 mm**. Se recomienda **1.5–1.7 mm**: con 2 mm los switches tienden a salirse con facilidad (por ejemplo al limpiar el teclado), ya que la pestaña de retención está diseñada para ese grosor.
+-   Los ficheros de la **protección de pantalla y controlador**, pensada para cortarse en **2 mm**.
+
+Por último, dentro de **X_\*** encontrarás una pieza adicional por si al principio no quieres montar el TPS65 pero te animas a añadirlo más adelante.
+
+### Coloca los switches guía
+
+Empieza introduciendo algunos switches en las esquinas y en el centro de la placa de switches (los ficheros de impresión 3D correspondientes son los que llevan **"switch"** en el nombre). Estos switches sirven de guía para alinear correctamente el resto del montaje.
+
+Una vez colocados en las posiciones correctas, introduce los tornillos **M2 de 5 mm** junto con los espaciadores de **10 mm** (también valen los de **7 mm**).
+
+![Placa de switches con espaciadores](https://github.com/jguillen-lab/BFS9000/wiki/images/switch_plate_with_spacers.jpg)
+
+### Prepara las pantallas
+
+Coloca el separador **`screen_spacer.3mf`** en cada pantalla para que queden paralelas al controlador. Aprovecha este paso para imprimir todo lo que vas a necesitar en esta fase:
+
+-   `screen_protector_riser_bottom.3mf` — x4
+-   `screen_protector_riser_top.3mf` — x4
+-   `screen_spacer.3mf` — x2
+-   `D31_spacer.3mf` — x2 *(solo si vas a usar espaciadores de 10 mm en lugar de 7 mm para la PCB)*
+
+![Separador de pantalla](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_separator_a.jpg)
+
+> En la foto se ve cinta adhesiva colocada durante el montaje inicial. No es necesaria, simplemente no llegué a retirarla en su momento.
+
+Coloca el separador como se muestra en la imagen. Aplica una pequeña cantidad de silicona caliente, introduce la pantalla en el conector y presiona ligeramente hasta que asiente.
+
+![Pantalla encajada en el separador](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_separator_b.jpg)
+
+> ⚠️ Ten cuidado con la temperatura de la silicona caliente y evita que entre en contacto con el conector o los pines de la pantalla.
+
+El resultado final debe quedar así:
+
+![Pantalla montada, resultado final](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_separator_c.jpg)
+
+### Monta los elevadores de pantalla
+
+Los espaciadores que usarás para los elevadores son de **10 mm**. Consulta la foto de referencia:
+
+![Elevador de pantalla](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_riser.jpg)
+
+El conjunto debe quedar montado así (los tornillos usados aquí son de **10 mm**, se necesitan **6 en total**, [enlace de compra](https://s.click.aliexpress.com/e/_c3DSDHS3), ver [BOM.es](es-BOM)):
+
+![Elevadores de pantalla montados](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_separator_d.jpg)
+
+### Coloca el protector de pantalla
+
+Por último en esta fase, coloca el protector de metacrilato de la pantalla con tornillos **M2 de 5 mm**.
+
+![Protector de pantalla](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_protector_a.jpg)
+
+El resultado final debe quedar así:
+
+![Protector de pantalla montado](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_protector_b.jpg)
+
+### Zona del D31
+
+Este paso depende de qué espaciadores hayas elegido para la PCB:
+
+-   Si elegiste los espaciadores de **10 mm**, coloca la pieza impresa `D31_spacer.3mf` junto con un espaciador de **4 mm**.
+-   Si elegiste los espaciadores de **7 mm**, **no** coloques la pieza impresa.
+
+Todo esto se realiza sobre el agujero cercano al componente **D31**.
+
+![Zona del D31, pieza impresa](https://github.com/jguillen-lab/BFS9000/wiki/images/d31_spacer_a.jpg)
+
+Con un tornillo de **10 mm** fija el conjunto a la placa inferior, dejándolo como se ve en la foto:
+
+![Zona del D31, tornillo en la placa inferior](https://github.com/jguillen-lab/BFS9000/wiki/images/d31_spacer_b.jpg)
+
+### Cierra la placa inferior
+
+Atornilla toda la placa inferior **excepto** el tornillo cercano al D31 (ese ya quedó colocado en el paso anterior).
+
+![Placa inferior atornillada](https://github.com/jguillen-lab/BFS9000/wiki/images/bottom_plate_a.jpg)
+
+Con todos los tornillos ya apretados, coloca el separador de **3 mm en acero inoxidable** como se muestra en la foto:
+
+![Separador final de acero inoxidable](https://github.com/jguillen-lab/BFS9000/wiki/images/bottom_plate_b.jpg)
 
 ---
 

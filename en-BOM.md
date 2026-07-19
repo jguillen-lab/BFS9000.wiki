@@ -41,8 +41,8 @@ The table includes both the technical component name and a more beginner-friendl
 | DUROCK MX Hotswap PCB | MX hot-swap sockets | 114 | [AliExpress](https://s.click.aliexpress.com/e/_c4cyYCXZ) | No | Allow switches to be replaced without desoldering. |
 | M2 10mm spacer | M2 standoff / spacer | 28 | [AliExpress](https://s.click.aliexpress.com/e/_c39UcRWL) | No | Used to assemble the keyboard layers. |
 | M2 4mm threaded nut | M2 threaded insert / nut | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c2zOkHYB) | No | — |
-| M2 stainless steel 304 screw, 3mm | Short M2 screws | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c4WWo0jp) | No | 3 mm screws. |
 | M2 stainless steel 304 screw, 5mm | M2 screws | 28 | [AliExpress](https://s.click.aliexpress.com/e/_c4WWo0jp) | No | 5 mm screws. |
+| M2 stainless steel 304 screw, 10mm | Long M2 screws | 6 | [AliExpress](https://s.click.aliexpress.com/e/_c3DSDHS3) | No | 10 mm screws, used to mount the display risers. |
 | 1/4W 2.2k resistor | 2.2 kΩ resistors | 6 | [AliExpress](https://s.click.aliexpress.com/e/_c3jx2mqR) | No | 1/4 W through-hole resistors. |
 
 ---
