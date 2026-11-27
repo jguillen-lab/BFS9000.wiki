@@ -292,7 +292,7 @@ The controllers are a critical part of the build.
 
 Before soldering:
 
-* Check the exact controller model.
+* Check the exact controller model: it must be the RP2040 board from the BOM (with **USR** and **RST** buttons), not an official Raspberry Pi Pico. See the [BOM note](en-BOM#rp2040-usb-c-16mb-boards).
 * Check the orientation.
 * Check which side must face up.
 * Decide whether you will solder it directly or use sockets.

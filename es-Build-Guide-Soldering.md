@@ -282,7 +282,7 @@ Los controladores son una parte crítica del montaje.
 
 Antes de soldar:
 
-- Comprueba el modelo exacto del controlador.
+- Comprueba el modelo exacto del controlador: debe ser la placa RP2040 de la BOM (con botones **USR** y **RST**), no una Raspberry Pi Pico oficial. Consulta la [nota de la BOM](es-BOM#placas-rp2040-usb-c-16mb).
 - Comprueba la orientación.
 - Verifica qué lado debe mirar hacia arriba.
 - Decide si lo vas a soldar directamente o montar con sockets.

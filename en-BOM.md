@@ -110,7 +110,17 @@ Personally, I prefer through-hole diodes because of the look, although they take
 
 ### RP2040 USB-C 16MB boards
 
-The RP2040 USB-C 16 MB boards used in this project are Pico-style clone boards, not original Raspberry Pi Pico boards.
+The RP2040 USB-C 16 MB boards used in this project are Pico-style clone boards (YD-RP2040 style), not original Raspberry Pi Pico boards.
+
+Besides the USB-C connector and the 16 MB flash, they have extra parts that the official Pico does not have, and the BFS9000 firmware relies on them:
+
+| Pin / part | On this board | On an official Pico |
+| --- | --- | --- |
+| GP23 | Onboard RGB LED (WS2812), used as the Caps Lock / Num Lock indicator | Controls the power supply mode |
+| GP24 | **USR** button, used to jump to the bootloader | Detects whether USB power (VBUS) is present |
+| **RST** button | Resets the controller | Not present |
+
+> ⚠️ **Do not use an official Raspberry Pi Pico with this firmware.** On the half that is not connected over USB, GP24 would read as a pressed USR button and the controller could keep jumping to the bootloader. Use the board listed in the BOM, or another one with the same pinout (WS2812 LED on GP23, USR button on GP24, BOOT and RST buttons).
 
 This matters because they are not 100% compatible with the original pinout. Some features may not behave in the same way, especially protection against dual USB connection between halves.
 

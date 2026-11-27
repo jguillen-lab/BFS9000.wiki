@@ -111,7 +111,17 @@ Personalmente prefiero los diodos through-hole por estética, aunque requieren m
 
 ### Placas RP2040 USB-C 16MB
 
-Las placas RP2040 USB-C de 16 MB usadas en este proyecto son placas clónicas tipo Pico, no placas Raspberry Pi Pico originales.
+Las placas RP2040 USB-C de 16 MB usadas en este proyecto son placas clónicas tipo Pico (estilo YD-RP2040), no placas Raspberry Pi Pico originales.
+
+Además del conector USB-C y la flash de 16 MB, tienen piezas que la Pico oficial no tiene, y el firmware del BFS9000 las usa:
+
+| Pin / pieza | En esta placa | En una Pico oficial |
+| --- | --- | --- |
+| GP23 | LED RGB de la placa (WS2812), usado como indicador de Bloq Mayús / Bloq Num | Controla el modo de la fuente de alimentación |
+| GP24 | Botón **USR**, usado para entrar en el bootloader | Detecta si hay alimentación USB (VBUS) |
+| Botón **RST** | Reinicia el controlador | No existe |
+
+> ⚠️ **No uses una Raspberry Pi Pico oficial con este firmware.** En la mitad que no está conectada por USB, GP24 se leería como el botón USR pulsado y el controlador podría quedarse entrando en el bootloader. Usa la placa de la BOM u otra con el mismo pinout (LED WS2812 en GP23, botón USR en GP24 y botones BOOT y RST).
 
 Esto es importante porque no son 100% compatibles con el esquema de pines de la original. Algunas funciones pueden no comportarse igual, especialmente la protección frente a doble conexión USB entre mitades.
 
