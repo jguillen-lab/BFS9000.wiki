@@ -24,11 +24,11 @@ El objetivo de esta Wiki es documentar el proyecto de forma práctica: qué piez
 
 - [Lista de materiales (BOM)](es-BOM)
 - [Guía de montaje](es-Build-Guide)
-- Notas de la PCB — próximamente
-- Carcasa y piezas mecánicas — próximamente
-- Pantallas OLED — próximamente
-- Opción de touchpad — próximamente
-- Notas sobre protección USB — próximamente
+- [Notas de la PCB](es-PCB-Notes): revisiones, pines del controlador y archivos de fabricación
+- [Carcasa y piezas mecánicas](es-Case): versiones de la carcasa, placas y piezas impresas
+- Pantallas OLED: [notas del BOM](es-BOM#pantallas-oled-ssd1306) y [guía de montaje, paso 12](es-Build-Guide-Extras#12-pantallas-oled)
+- Opción de touchpad: [BOM](es-BOM#touchpad) y [guía de montaje, paso 14](es-Build-Guide-Extras#14-touchpad-opcional)
+- Protección USB: [BOM](es-BOM#protección-usb) y [guía de montaje, paso 15](es-Build-Guide-Extras#15-protección-usb-opcional)
 
 ### Firmware
 
@@ -42,7 +42,7 @@ El objetivo de esta Wiki es documentar el proyecto de forma práctica: qué piez
 
 ## Estado actual
 
-Ya están disponibles el BOM, la guía de montaje completa y las páginas de firmware y MARCOntroller. Las páginas de hardware marcadas como *próximamente* siguen en preparación.
+Todas las páginas del índice están disponibles: hardware, firmware y software.
 
 ---
 

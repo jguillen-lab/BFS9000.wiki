@@ -22,11 +22,11 @@ The goal of this wiki is to document the project in a practical way: what parts 
 
 - [BOM](en-BOM)
 - [Build Guide](en-Build-Guide)
-- PCB notes — coming soon
-- Case and mechanical parts — coming soon
-- OLED displays — coming soon
-- Touchpad option — coming soon
-- USB protection notes — coming soon
+- [PCB notes](en-PCB-Notes): revisions, controller pinout and manufacturing files
+- [Case and mechanical parts](en-Case): case versions, plates and printed parts
+- OLED displays: [BOM notes](en-BOM#ssd1306-oled-displays) and [Build Guide, step 12](en-Build-Guide-Extras#12-oled-displays)
+- Touchpad option: [BOM](en-BOM#touchpad) and [Build Guide, step 14](en-Build-Guide-Extras#14-optional-touchpad)
+- USB protection: [BOM](en-BOM#usb-protection) and [Build Guide, step 15](en-Build-Guide-Extras#15-optional-usb-protection)
 
 ### Firmware
 
@@ -40,7 +40,7 @@ The goal of this wiki is to document the project in a practical way: what parts 
 
 ## Current status
 
-The BOM, the full build guide, the firmware and MARCOntroller pages are available. The hardware pages marked *coming soon* are still being written.
+All the pages in the index are available: hardware, firmware and software.
 
 ---
 
