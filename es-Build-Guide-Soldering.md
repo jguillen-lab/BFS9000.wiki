@@ -22,14 +22,11 @@
 
 Antes de soldar:
 
--   Revisa que la PCB no tenga golpes, pistas dañadas o pads levantados.
-    
--   Comprueba que no haya restos metálicos.
-    
--   Verifica la serigrafía de orientación.
-    
--   Comprueba visualmente los pads de los LEDs RGB, ya que suelen ser una zona crítica.
-    
+- Revisa que la PCB no tenga golpes, pistas dañadas o pads levantados.
+- Comprueba que no haya restos metálicos.
+- Verifica la serigrafía de orientación.
+- Comprueba visualmente los pads de los LEDs RGB, ya que suelen ser una zona crítica.
+
 ---
 
 ## 2. Diodos
@@ -48,27 +45,19 @@ Ten en cuenta que algunos diodos quedan situados en el mismo espacio que un esta
 
 Antes de soldar:
 
--   Localiza la marca de orientación en la PCB.
-    
--   Localiza la banda del diodo.
-    
--   Asegúrate de que todos siguen la misma orientación indicada por la serigrafía.
-    
+- Localiza la marca de orientación en la PCB.
+- Localiza la banda del diodo.
+- Asegúrate de que todos siguen la misma orientación indicada por la serigrafía.
 
 Proceso recomendado:
 
-1.  Coloca los diodos en sus posiciones.
-    
-2.  Comprueba la orientación de todos antes de soldar.
-    
-3.  Suelda una pata de cada diodo.
-    
-4.  Revisa que estén bien asentados.
-    
-5.  Suelda la otra pata.
-    
-6.  Corta el sobrante de las patas, si corresponde.
-    
+1. Coloca los diodos en sus posiciones.
+2. Comprueba la orientación de todos antes de soldar.
+3. Suelda una pata de cada diodo.
+4. Revisa que estén bien asentados.
+5. Suelda la otra pata.
+6. Corta el sobrante de las patas, si corresponde.
+
 **Vídeos del proceso** (toca una miniatura para abrir la versión en alta resolución):
 
 [<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/00-bend-the-diodes.webp" width="100%" alt="Doblar los diodos">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/00-bend-the-diodes.webp)
@@ -85,12 +74,9 @@ Proceso recomendado:
 
 Después de soldar, revisa:
 
--   que no haya puentes de estaño;
-    
--   que ningún diodo esté invertido;
-    
--   que las patas sobrantes no puedan tocar otros pads.
-    
+- que no haya puentes de estaño;
+- que ningún diodo esté invertido;
+- que las patas sobrantes no puedan tocar otros pads.
 
 ---
 
@@ -124,23 +110,17 @@ Antes de soldar la resistencia de identificación, asegúrate de que has decidid
 
 Antes de soldar:
 
--   Comprueba el valor de cada componente.
-    
--   Comprueba si tiene orientación.
-    
--   Revisa si pertenece a una función opcional.
-    
+- Comprueba el valor de cada componente.
+- Comprueba si tiene orientación.
+- Revisa si pertenece a una función opcional.
 
 Proceso recomendado:
 
-1.  Presenta los componentes sobre la PCB.
-    
-2.  Verifica valores y posiciones.
-    
-3.  Suelda con poco estaño.
-    
-4.  Revisa con lupa o buena iluminación.
-    
+1. Presenta los componentes sobre la PCB.
+2. Verifica valores y posiciones.
+3. Suelda con poco estaño.
+4. Revisa con lupa o buena iluminación.
+
 **Vídeos del proceso** (toca una miniatura para abrir la versión en alta resolución):
 
 [<img src="https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/360/04-solder-the-resistors.webp" width="100%" alt="Soldar las resistencias">](https://media.githubusercontent.com/media/jguillen-lab/BFS9000/main/media/720/04-solder-the-resistors.webp)
@@ -166,16 +146,12 @@ La cadena de LEDs sigue este orden:
 
 1. `MLED1` a `MLED29`
    LEDs de la parte `MAIN` del teclado. Corresponden a la zona principal, donde está la mayor parte de las teclas. Son LEDs por tecla.
-
 2. `MULED1` a `MULED3`
    LEDs `MAIN UNDERGLOW`. Son los LEDs underglow de la parte principal.
-
 3. `TLED1` a `TLED6`
    LEDs de la parte `TOP`, correspondientes a las teclas de función.  Son LEDs por tecla.
-
 4. `SLED1` a `SLED22`
    LEDs de la parte `SIDE`. Son LEDs por tecla de la zona lateral.
-
 5. `SULED1` a `SULED2`
    LEDs `SIDE UNDERGLOW`. Son los LEDs underglow de la parte lateral.
 
@@ -209,32 +185,22 @@ Antes de alimentar la PCB, revisa especialmente:
 * continuidad de alimentación;
 * continuidad de datos entre el último LED funcional y el primero que no enciende.
 
-
 Antes de soldar:
 
--   Comprueba el modelo exacto de LED.
-    
--   Comprueba la orientación de cada LED antes de soldarlo. El punto serigrafiado junto al pad debe coincidir con la pata del LED que tiene el corte diagonal. Además, estos LEDs se sueldan con la parte iluminada mirando hacia abajo; mientras los estás soldando, no verás la cara que emite la luz.
-
--   Identifica entrada y salida de datos.
-    
--   Revisa el orden de la cadena LED.
+- Comprueba el modelo exacto de LED.
+- Comprueba la orientación de cada LED antes de soldarlo. El punto serigrafiado junto al pad debe coincidir con la pata del LED que tiene el corte diagonal. Además, estos LEDs se sueldan con la parte iluminada mirando hacia abajo; mientras los estás soldando, no verás la cara que emite la luz.
+- Identifica entrada y salida de datos.
+- Revisa el orden de la cadena LED.
 
 ![Posición de los LEDs](https://github.com/jguillen-lab/BFS9000/wiki/images/led-position.jpg)
 
-
 Proceso recomendado:
 
-1.  Coloca un LED.
-    
-2.  Verifica orientación.
-    
-3.  Suelda con cuidado.
-    
-4.  Repite por secciones.
-    
-5.  Si es posible, prueba la cadena antes de montar todos los LEDs.
-    
+1. Coloca un LED.
+2. Verifica orientación.
+3. Suelda con cuidado.
+4. Repite por secciones.
+5. Si es posible, prueba la cadena antes de montar todos los LEDs.
 
 Si un LED está mal orientado o dañado, puede cortar la cadena a partir de ese punto.
 
@@ -251,27 +217,18 @@ Los sockets hotswap permiten montar switches sin soldarlos directamente.
 
 Antes de soldar:
 
--   Comprueba que cada socket encaja plano contra la PCB.
-    
--   Verifica que está colocado en el lado correcto.
-    
--   Asegúrate de que no queda inclinado.
-    
+- Comprueba que cada socket encaja plano contra la PCB.
+- Verifica que está colocado en el lado correcto.
+- Asegúrate de que no queda inclinado.
 
 Proceso recomendado:
 
-1.  Coloca varios sockets.
-    
-2.  Sujeta la PCB de forma estable.
-    
-3.  Suelda un pad de cada socket.
-    
-4.  Comprueba que el socket sigue plano.
-    
-5.  Suelda el segundo pad.
-    
-6.  Repite hasta completar la PCB.
-    
+1. Coloca varios sockets.
+2. Sujeta la PCB de forma estable.
+3. Suelda un pad de cada socket.
+4. Comprueba que el socket sigue plano.
+5. Suelda el segundo pad.
+6. Repite hasta completar la PCB.
 
 Un socket mal soldado puede provocar que una tecla falle de forma intermitente.
 
@@ -288,25 +245,17 @@ Esta sección cubre conectores externos y conectores entre partes del teclado.
 
 Antes de soldar:
 
--   Comprueba la orientación.
-    
--   Comprueba que el conector queda alineado con la carcasa o el borde de la PCB.
-    
--   Verifica que no queda levantado.
-    
+- Comprueba la orientación.
+- Comprueba que el conector queda alineado con la carcasa o el borde de la PCB.
+- Verifica que no queda levantado.
 
 Proceso recomendado:
 
-1.  Presenta el conector sin soldar.
-    
-2.  Comprueba alineación mecánica.
-    
-3.  Suelda primero un pin o anclaje.
-    
-4.  Revisa que sigue recto.
-    
-5.  Suelda el resto.
-    
+1. Presenta el conector sin soldar.
+2. Comprueba alineación mecánica.
+3. Suelda primero un pin o anclaje.
+4. Revisa que sigue recto.
+5. Suelda el resto.
 
 **Vídeos del proceso** (toca una miniatura para abrir la versión en alta resolución):
 
@@ -333,27 +282,18 @@ Los controladores son una parte crítica del montaje.
 
 Antes de soldar:
 
--   Comprueba el modelo exacto del controlador.
-    
--   Comprueba la orientación.
-    
--   Verifica qué lado debe mirar hacia arriba.
-    
--   Decide si lo vas a soldar directamente o montar con sockets.
-    
+- Comprueba el modelo exacto del controlador.
+- Comprueba la orientación.
+- Verifica qué lado debe mirar hacia arriba.
+- Decide si lo vas a soldar directamente o montar con sockets.
 
 Proceso recomendado:
 
-1.  Presenta el controlador en la PCB.
-    
-2.  Comprueba orientación y alineación.
-    
-3.  Si usas sockets, suelda primero los sockets.
-    
-4.  Si sueldas directo, revisa dos veces antes de hacerlo.
-    
-5.  Comprueba que el botón reset/boot queda accesible si es necesario.
-    
+1. Presenta el controlador en la PCB.
+2. Comprueba orientación y alineación.
+3. Si usas sockets, suelda primero los sockets.
+4. Si sueldas directo, revisa dos veces antes de hacerlo.
+5. Comprueba que el botón reset/boot queda accesible si es necesario.
 
 No conectes todavía por USB si no has revisado antes posibles cortos entre alimentación y masa.
 
