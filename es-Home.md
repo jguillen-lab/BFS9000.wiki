@@ -36,14 +36,13 @@ El objetivo de esta Wiki es documentar el proyecto de forma práctica: qué piez
 
 ### Software
 
-- MARCOntroller — próximamente
-- Integración con Home Assistant / MQTT — próximamente
+- [MARCOntroller](es-MARCOntroller): control de la iluminación desde el PC e integración con Home Assistant / MQTT
 
 ---
 
 ## Estado actual
 
-La Wiki todavía está en construcción. La primera página añadida es el **BOM**, para que quien quiera montar el teclado pueda empezar revisando las piezas necesarias antes de que esté lista la guía completa de montaje.
+Ya están disponibles el BOM, la guía de montaje completa y las páginas de firmware y MARCOntroller. Las páginas de hardware marcadas como *próximamente* siguen en preparación.
 
 ---
 

@@ -34,14 +34,13 @@ The goal of this wiki is to document the project in a practical way: what parts 
 
 ### Software
 
-- MARCOntroller — coming soon
-- Home Assistant / MQTT integration — coming soon
+- [MARCOntroller](en-MARCOntroller): lighting control from the PC and Home Assistant / MQTT integration
 
 ---
 
 ## Current status
 
-This wiki is still being written. The first page being added is the **BOM**, so builders can start reviewing the required parts before the full assembly guide is ready.
+The BOM, the full build guide, the firmware and MARCOntroller pages are available. The hardware pages marked *coming soon* are still being written.
 
 ---
 
