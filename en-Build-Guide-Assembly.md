@@ -85,6 +85,12 @@ The final result should look like this:
 
 ![Display protector installed](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_protector_b.jpg)
 
+And this is how it looks on the finished keyboard:
+
+![Display protector on the finished keyboard](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_protector_c.jpg)
+
+*Display protector cut by Exclusivas Artesanas Manuel Suárez. Special thanks to Yeray.*
+
 ### D31 area
 
 This step depends on which standoffs you chose for the PCB:

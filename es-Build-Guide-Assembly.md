@@ -90,6 +90,12 @@ El resultado final debe quedar así:
 
 ![Protector de pantalla montado](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_protector_b.jpg)
 
+Y así queda en el teclado terminado:
+
+![Protector de pantalla en el teclado terminado](https://github.com/jguillen-lab/BFS9000/wiki/images/screen_protector_c.jpg)
+
+*Protector de pantalla cortado por Exclusivas Artesanas Manuel Suárez. Agradecimiento especial a Yeray.*
+
 ### Zona del D31
 
 Este paso depende de qué espaciadores hayas elegido para la PCB:
