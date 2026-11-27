@@ -10,14 +10,15 @@ El BFS9000 usa **QMK + Vial** en el controlador RP2040 de cada mitad. Esta pági
 
 El firmware compilado se publica en las [Releases](https://github.com/jguillen-lab/BFS9000/releases?q=firmware) del repositorio, con etiquetas `firmware/bfs9000-vX.Y.Z`. Usa la más reciente.
 
-Cada versión incluye dos archivos:
+Cada versión incluye estos archivos:
 
 | Archivo | Para qué sirve |
 | --- | --- |
-| `jguillen_lab_bfs9000_vial_vX.Y.Z.uf2` | El firmware que hay que flashear. Es el que necesitas. |
-| `jguillen_lab_bfs9000_vial_vX.Y.Z.elf` | Artefacto de compilación para depurar. No hace falta para flashear. |
+| `jguillen_lab_bfs9000_vial_vX.Y.Z_en.uf2` | El firmware que hay que flashear, con los textos de ayuda en inglés (distribución US). |
+| `jguillen_lab_bfs9000_vial_vX.Y.Z_es.uf2` | El firmware que hay que flashear, con los textos de ayuda en español (distribución española). |
+| `jguillen_lab_bfs9000_vial_vX.Y.Z_en.elf`, `..._es.elf` | Artefactos de compilación para depurar. No hacen falta para flashear. |
 
-Las dos mitades usan el mismo archivo `.uf2` y deben llevar siempre la misma versión.
+Elige el `.uf2` de tu idioma. Las dos mitades usan el mismo archivo `.uf2` y deben llevar siempre la misma versión. Las versiones anteriores a la `v1.2.0` tienen un solo `.uf2`, en español.
 
 ---
 
@@ -54,7 +55,7 @@ Las dos mitades usan el mismo archivo `.uf2` y deben llevar siempre la misma ver
 - **Typing Heatmap:** elige *Typing Heatmap* en el menú de iluminación de Vial. Las teclas frías y la iluminación inferior muestran el color elegido en **RGB Color**, las teclas se calientan hacia el rojo al escribir y **RGB Speed** define lo rápido que se enfrían.
 - **Apagado por inactividad:** la iluminación se apaga tras 10 minutos sin usar teclas, encoder ni trackpad, en las dos mitades a la vez, y vuelve con cualquier pulsación.
 - **Indicadores de bloqueo:** el LED del controlador de la mitad izquierda muestra **Bloq Mayús** y el de la mitad derecha **Bloq Num**.
-- **Tecla de ayuda:** el keycode propio **Ayuda** (en Vial, entre los keycodes de usuario). Mantenla y pulsa cualquier tecla: en lugar de escribir, la OLED derecha muestra qué hace esa tecla. Si además mantienes **Shift** (o **AltGr** con los textos en español), muestra el carácter que escribe la tecla con él. Los textos están en inglés; para tenerlos en español, compila el firmware con `-e BFS_HELP_LANG=es`, que además supone la distribución de teclado española en lugar de la US (consulta el [README del firmware](https://github.com/jguillen-lab/BFS9000/blob/main/firmware/README.es.md)).
+- **Tecla de ayuda:** el keycode propio **Ayuda** (en Vial, entre los keycodes de usuario). Mantenla y pulsa cualquier tecla: en lugar de escribir, la OLED derecha muestra qué hace esa tecla. Si además mantienes **Shift** (o **AltGr** con los textos en español), muestra el carácter que escribe la tecla con él. El firmware `_en` muestra los textos en inglés y supone la distribución US; el `_es` los muestra en español y supone la distribución española (consulta el [README del firmware](https://github.com/jguillen-lab/BFS9000/blob/main/firmware/README.es.md)).
 - **Pantallas OLED, encoder y trackpad (TPS65):** el firmware los admite si están montados. El mismo firmware funciona con trackpad o sin él.
 
 ---

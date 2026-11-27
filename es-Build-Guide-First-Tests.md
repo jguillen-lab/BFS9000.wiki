@@ -39,7 +39,7 @@ Solo se puede flashear la mitad de la RP2040 que esté conectada por USB en ese 
 1. Conecta por USB únicamente la mitad que vas a flashear.
 2. Ponla en modo bootloader (ver arriba).
 3. La RP2040 aparecerá como una unidad de almacenamiento USB (`RPI-RP2`).
-4. Copia el archivo de firmware (`.uf2`) a la unidad. Las dos mitades usan el mismo archivo y deben llevar la misma versión. El controlador se reiniciará solo en cuanto termine de copiarse.
+4. Copia el archivo de firmware (`.uf2`) de tu idioma (`_en` o `_es`) a la unidad. Las dos mitades usan el mismo archivo y deben llevar la misma versión. El controlador se reiniciará solo en cuanto termine de copiarse.
 5. Desconecta esa mitad, conecta la otra y repite el proceso.
 
 **De dónde sacar el firmware:**

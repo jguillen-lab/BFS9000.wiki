@@ -39,7 +39,7 @@ You can only flash the RP2040 half that is currently connected via USB. Because 
 1. Connect only the half you are about to flash via USB.
 2. Put it into bootloader mode (see above).
 3. The RP2040 will show up as a USB mass storage device (`RPI-RP2`).
-4. Copy the `.uf2` firmware file onto the drive. Both halves use the same file and must run the same release. The controller reboots on its own as soon as the copy finishes.
+4. Copy the `.uf2` firmware file in your language (`_en` or `_es`) onto the drive. Both halves use the same file and must run the same release. The controller reboots on its own as soon as the copy finishes.
 5. Disconnect that half, connect the other one, and repeat the process.
 
 **Where to get the firmware:**
