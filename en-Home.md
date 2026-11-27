@@ -30,9 +30,7 @@ The goal of this wiki is to document the project in a practical way: what parts 
 
 ### Firmware
 
-- QMK/Vial firmware — coming soon
-- RGB configuration — coming soon
-- Flashing guide — coming soon
+- [Firmware](en-Firmware): download, flashing, Vial and lighting
 
 ### Software
 

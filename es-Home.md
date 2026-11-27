@@ -32,9 +32,7 @@ El objetivo de esta Wiki es documentar el proyecto de forma práctica: qué piez
 
 ### Firmware
 
-- Firmware QMK/Vial — próximamente
-- Configuración RGB — próximamente
-- Guía de flasheo — próximamente
+- [Firmware](es-Firmware): descarga, flasheo, Vial e iluminación
 
 ### Software
 

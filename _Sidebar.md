@@ -13,6 +13,7 @@
   * [3. Displays & extras](https://github.com/jguillen-lab/BFS9000/wiki/en-Build-Guide-Extras)
   * [4. Assembly & final tests](https://github.com/jguillen-lab/BFS9000/wiki/en-Build-Guide-Assembly)
   * [5. Troubleshooting](https://github.com/jguillen-lab/BFS9000/wiki/en-Build-Guide-Troubleshooting)
+* [Firmware](https://github.com/jguillen-lab/BFS9000/wiki/en-Firmware)
 
 ### 🇪🇸 Español
 
@@ -25,3 +26,4 @@
   * [3. Pantallas y extras](https://github.com/jguillen-lab/BFS9000/wiki/es-Build-Guide-Extras)
   * [4. Montaje y pruebas finales](https://github.com/jguillen-lab/BFS9000/wiki/es-Build-Guide-Assembly)
   * [5. Problemas frecuentes](https://github.com/jguillen-lab/BFS9000/wiki/es-Build-Guide-Troubleshooting)
+* [Firmware](https://github.com/jguillen-lab/BFS9000/wiki/es-Firmware)
