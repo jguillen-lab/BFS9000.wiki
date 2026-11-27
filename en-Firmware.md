@@ -54,8 +54,8 @@ Both halves use the same `.uf2` file and must always run the same release.
 * **Typing Heatmap:** select *Typing Heatmap* in Vial's lighting menu. Cold keys and the underglow show the colour chosen in **RGB Color**, keys warm up towards red as you type, and **RGB Speed** sets how fast they cool down.
 * **Idle timeout:** the lighting turns off after 10 minutes without using keys, encoder or trackpad, on both halves at once, and comes back with any input.
 * **Lock indicators:** the controller LED of the left half shows **Caps Lock** and the one on the right half shows **Num Lock**.
-* **Help key:** the custom keycode **Ayuda** (in Vial, under the user keycodes). Hold it and press any key: instead of typing, the right OLED shows what that key does.
-* **OLED displays, encoder and trackpad (TPS65):** supported by the firmware if they are installed.
+* **Help key:** the custom keycode **Ayuda** (in Vial, under the user keycodes). Hold it and press any key: instead of typing, the right OLED shows what that key does. Also hold **Shift** (or **AltGr** with the Spanish texts) to see the character the key types with it. The texts are in English; to have them in Spanish, build the firmware with `-e BFS_HELP_LANG=es`, which also assumes the Spanish keyboard layout instead of US (see the [firmware README](https://github.com/jguillen-lab/BFS9000/tree/main/firmware)).
+* **OLED displays, encoder and trackpad (TPS65):** supported by the firmware if they are installed. The same firmware works with or without the trackpad.
 
 ---
 

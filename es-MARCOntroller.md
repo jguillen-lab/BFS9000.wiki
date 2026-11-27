@@ -23,22 +23,19 @@ Los binarios para Windows, Linux y macOS (x86_64 y ARM64) se publican en las [Re
 
 ## 2. Primeros pasos
 
-El BFS9000 usa **VID `FEED`** y **PID `9000`**. MARCOntroller busca por defecto el PID `0000`, así que primero crea la configuración con el PID del BFS9000:
+Crea la configuración y abre la UI de escritorio:
 
 ```text
-marcontroller --pid 9000 config init
-```
-
-Después abre la UI de escritorio:
-
-```text
+marcontroller config init
 marcontroller ui
 ```
 
-La UI y el agente MQTT leen esa configuración. En los comandos de la CLI, añade `--pid 9000`, por ejemplo:
+Desde la `v0.3.0`, MARCOntroller busca por defecto el BFS9000 (**VID `FEED`**, **PID `9000`**). Con versiones anteriores, añade `--pid 9000` a cada comando, por ejemplo `marcontroller --pid 9000 config init`.
+
+La UI y el agente MQTT leen esa configuración. La CLI funciona directamente, por ejemplo:
 
 ```text
-marcontroller --pid 9000 solid-rgb --r 255 --g 0 --b 255
+marcontroller solid-rgb --r 255 --g 0 --b 255
 ```
 
 > Sustituye `marcontroller` por el nombre del archivo que descargaste, por ejemplo `marcontroller-windows-x86_64.exe`.
