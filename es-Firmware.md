@@ -48,6 +48,10 @@ Elige el `.uf2` de tu idioma. Las dos mitades usan el mismo archivo `.uf2` y deb
 - **Mi keymap:** puedes cargar el keymap que uso con **File → Load saved layout**, usando [jguillen.vil](https://github.com/jguillen-lab/BFS9000/blob/main/firmware/jguillen.vil).
 - **Conservar tu configuración:** desde la `v1.1.0`, flashear una versión nueva conserva lo que guardaste con Vial. Solo se reinicia cuando cambia la estructura de la EEPROM, y las notas de la versión lo indican cuando ocurre. Aun así, guarda una copia con **File → Save current layout** antes de flashear.
 
+### VIA (experimental)
+
+También hay un firmware VIA experimental. Compila, pero todavía no se ha probado en el teclado y no se adjunta a las releases. Tiene el mismo keymap y las mismas funciones que el firmware Vial, pero los tap dance son fijos y no hay combos, key overrides ni QMK settings. Cambiar entre Vial y VIA reinicia la configuración. Para compilarlo y cargarlo en VIA, consulta el [README del firmware](https://github.com/jguillen-lab/BFS9000/blob/main/firmware/README.es.md#firmware-via).
+
 ---
 
 ## 4. Funciones del BFS9000

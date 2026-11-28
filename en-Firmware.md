@@ -48,6 +48,10 @@ Choose the `.uf2` in your language. Both halves use the same `.uf2` file and mus
 * **My keymap:** you can load the keymap I use with **File → Load saved layout**, using [jguillen.vil](https://github.com/jguillen-lab/BFS9000/blob/main/firmware/jguillen.vil).
 * **Keeping your configuration:** from `v1.1.0` on, flashing a new release keeps what you saved with Vial. It is only reset when the EEPROM layout changes, and the release notes say so when that happens. Even so, save a backup with **File → Save current layout** before flashing.
 
+### VIA (experimental)
+
+There is also an experimental VIA firmware. It builds, but it has not been tested on the keyboard yet, and it is not attached to the releases. It has the same keymap and features as the Vial firmware, but the tap dances are fixed and there are no combos, key overrides or QMK settings. Switching between Vial and VIA resets the configuration. To build it and load it in VIA, see the [firmware README](https://github.com/jguillen-lab/BFS9000/tree/main/firmware#via-firmware).
+
 ---
 
 ## 4. BFS9000 features
